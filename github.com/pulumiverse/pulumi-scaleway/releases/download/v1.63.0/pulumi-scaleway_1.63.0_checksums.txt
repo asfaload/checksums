@@ -1,0 +1,6 @@
+54cefc7e1b15be7828f2f48cc35420963b6331f7  ./pulumi-resource-scaleway-v1.63.0-darwin-amd64.tar.gz
+e7ef818559dc575face0ab5fe39797aabae7ae06  ./pulumi-resource-scaleway-v1.63.0-darwin-arm64.tar.gz
+023719f6a1035dbb23c6869728004b61e1e5aa39  ./pulumi-resource-scaleway-v1.63.0-linux-amd64.tar.gz
+821324d2fc223f17f4e938dcc357c1217250072f  ./pulumi-resource-scaleway-v1.63.0-linux-arm64.tar.gz
+ae5a101377351ea72b2c9cd31f3cdbf58e7d0bd5  ./pulumi-resource-scaleway-v1.63.0-windows-amd64.tar.gz
+e8672df104dd0ab9d277cec1bf7c4ee90ea3a339  ./pulumi-resource-scaleway-v1.63.0-windows-arm64.tar.gz

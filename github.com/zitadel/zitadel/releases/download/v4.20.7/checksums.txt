@@ -1,0 +1,7 @@
+56e6580a06c6606aaa110e9e22c7cff701dc4c4baded8b4b8ca6232b5a8e5026  .artifacts/pack/zitadel-darwin-amd64.tar.gz
+af8e52632c560a23541951da941499f123eda81363db6309111905b21b78be83  .artifacts/pack/zitadel-darwin-arm64.tar.gz
+0e2432e5f1c534f203c14870dd7d96294eabc13fc7b1244a1fed739b89e0c2bc  .artifacts/pack/zitadel-linux-amd64.tar.gz
+fdd70ba3fcc9b12fa7bf4f8aa1a7085072f4a685d87880560f496f57ee004266  .artifacts/pack/zitadel-linux-arm64.tar.gz
+e34ef41cac94c570956ee73450f2be6d3d97c203c8f651e2e4fefa1050a5bd5e  .artifacts/pack/zitadel-login.tar.gz
+ee221c8e0fea50bb169f2d2c36b3aa2b54d20c53113372d30eecd3211b44f858  .artifacts/pack/zitadel-windows-amd64.tar.gz
+017c04b6bbba3b7dc43f5d3016aa9670bd65accde0615eadd7537940aa076a11  .artifacts/pack/zitadel-windows-arm64.tar.gz

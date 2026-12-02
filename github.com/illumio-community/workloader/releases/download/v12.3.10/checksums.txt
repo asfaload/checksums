@@ -1,0 +1,5 @@
+windows: 85244d32942c87a9da77ea8b268fc9a654c95be535b0dd5fbda1bcf073f2299e  ./windows-v12.3.10/workloader.exe
+mac amd64: 3cea26d5d808557d4cc861739d5db9426e27e55d3e0ca4487e5bf8a49ba5398e  ./mac_amd64-v12.3.10/workloader
+mac arm64: 226211a0ba02267e879f5581adfe1854efd4eeb00a9b4a96655af9e23ea236c0  ./mac_arm64-v12.3.10/workloader
+linux amd64: b5abc761a5561e34ec5096cafcd6f6cb23a0d0bb11b9cd9c835526fbcc3dc217  ./linux_amd64-v12.3.10/workloader
+linux arm: f977bf5ce0f997fe6ff499db0e78f82aa1adc92bb7423a737de23c49b381c48d  ./linux_arm-v12.3.10/workloader

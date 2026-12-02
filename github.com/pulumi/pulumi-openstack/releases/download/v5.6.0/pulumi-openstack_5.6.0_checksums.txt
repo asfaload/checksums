@@ -1,0 +1,6 @@
+9d9dbef813f517cccca01c8abc370988d9577404  ./pulumi-resource-openstack-v5.6.0-darwin-amd64.tar.gz
+a6ad5d96ff7cda78f1eb7218b92ad1fd48135ad4  ./pulumi-resource-openstack-v5.6.0-darwin-arm64.tar.gz
+8b494b820edd4bc490346c88839ace5ae93ff617  ./pulumi-resource-openstack-v5.6.0-linux-amd64.tar.gz
+c1817a2175c3b0ccf84abccace2b22656b6708e0  ./pulumi-resource-openstack-v5.6.0-linux-arm64.tar.gz
+87feed0a71f74ac3c01e58dc98398a006fcde852  ./pulumi-resource-openstack-v5.6.0-windows-amd64.tar.gz
+2f21233ba77b2bba35e2da2623f386432b942c0c  ./pulumi-resource-openstack-v5.6.0-windows-arm64.tar.gz

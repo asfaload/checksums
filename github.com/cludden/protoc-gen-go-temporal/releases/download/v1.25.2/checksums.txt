@@ -1,0 +1,5 @@
+c30bcd18800c8cb56a8ffbfded0454e5592897e455e8bd8470678e4b07558cb2  protoc-gen-go_temporal_1.25.2_darwin_amd64.tar.gz
+a491941a6b2b14fa96ea4cc688124619f456523d51f7ae0a5a96ec5b64b1d115  protoc-gen-go_temporal_1.25.2_darwin_arm64.tar.gz
+682bac153d1d95be2b206489da10943595dbefdb2a865d1a9673398a26b7a9da  protoc-gen-go_temporal_1.25.2_linux_amd64.tar.gz
+96efe8930680aaee35b2381348b88c8dfe9dd13830e450bbc7dafb316fe28c7a  protoc-gen-go_temporal_1.25.2_linux_arm64.tar.gz
+249e2122ce53f94f1484441e810a737ae5d28b0eb4cb7d0d0d4dec23bc135306  protoc-gen-go_temporal_1.25.2_windows_amd64.tar.gz

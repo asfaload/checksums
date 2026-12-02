@@ -1,0 +1,17 @@
+c9ab3cfe13a2337c6851905bef81ada641d547a443bee13b3e8602f2ab4c2375  ./cvmc-v0.15.6
+7fa7abc415cfddbeb6b88a9f9746212fc97cb6d091bc492b00f2e996e5382c11  ./tinfoil-inference-v0.15.6+gpu-manifest.json
+5e353bf4a2d96811e8b0a4e50a6645cdbc1c5b6d02db659f94af9b473b878cdb  ./tinfoil-inference-v0.15.6+gpu.initrd
+4b0fb56f1bfded137ed6cedc0b4e4c581aec51cb381c2e29fe7b02d02bfc8e4d  ./tinfoil-inference-v0.15.6+gpu.raw
+3819a7d90aa695fc70c54c10716c038f637990192eb3b6693a73a4b060705c82  ./tinfoil-inference-v0.15.6+gpu.vmlinuz
+4cd5668429c44a411c7d5386f3ab02da41c058254c45565421328cb19cbaa72d  ./tinfoil-inference-v0.15.6-manifest.json
+5e353bf4a2d96811e8b0a4e50a6645cdbc1c5b6d02db659f94af9b473b878cdb  ./tinfoil-inference-v0.15.6.initrd
+4b127a9ff5954f797f6a2ab9ee278a4afb0dec712d1e0943acea37da44312a85  ./tinfoil-inference-v0.15.6.raw
+e71c23ddd20d70972dd215bb188b35bce907c291c10ae5070683818832b57915  ./tinfoil-inference-v0.15.6.vmlinuz
+a08d4c77b9ab2e275c5a0aded444793c6c35d5b1d64a245a6e55d1d4bb00c49a  ./tinfoil-snp-v0.15.6+gpu.igvm
+39dc84a90ce545fcba5dc64372ec72b0d9754b83e5e996edd5d6f11c8f9e8617  ./tinfoil-snp-v0.15.6+gpu.igvm.manifest.json
+42fff5214bf3efb3916d79eb7d4aaa6dc0fb29d66c756329b3f8244d553d78d6  ./tinfoil-snp-v0.15.6.igvm
+7c0d7fe8b93edbccb665bc221d8f1e038de6247c4502f7c7c03adba6fd21ea8d  ./tinfoil-snp-v0.15.6.igvm.manifest.json
+43f7f92ff0c2b1956c9b47acd6bb69dc639b814a8ee6f95974ff22b4044b7483  ./tinfoil-tdx-v0.15.6+gpu.igvm
+1b745231df677064d3a5f555f7f6ca5ddaed1e72f76877e3e48bd0b5a054bd63  ./tinfoil-tdx-v0.15.6+gpu.igvm.manifest.json
+6b40329695a153cdc1f341accdd651637b1d5d208a00aa3baedf8cc891f2aebe  ./tinfoil-tdx-v0.15.6.igvm
+0fba98fdce440206e5245ff8b7b3642c8bdaedd4f8ccbdcf2e2c66a5011ad401  ./tinfoil-tdx-v0.15.6.igvm.manifest.json

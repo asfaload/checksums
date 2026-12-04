@@ -1,0 +1,6 @@
+4f962438c6b9111832432289a70aaa2c3860b3a9  ./pulumi-resource-fastly-v13.1.0-darwin-amd64.tar.gz
+9d7c486b461b9da860882bc784bf87dbe4cf4aa5  ./pulumi-resource-fastly-v13.1.0-darwin-arm64.tar.gz
+1e3e254e26f87be3c5aaf76c6847cb4a42bf42e9  ./pulumi-resource-fastly-v13.1.0-linux-amd64.tar.gz
+0f4a296d314bf05f5b0a012b7672f72636b137a3  ./pulumi-resource-fastly-v13.1.0-linux-arm64.tar.gz
+b33f9a7bac06b9dadbf94af9c748084d491931d1  ./pulumi-resource-fastly-v13.1.0-windows-amd64.tar.gz
+f85bc28ee9351341902a82b1d5cbdbddab968d31  ./pulumi-resource-fastly-v13.1.0-windows-arm64.tar.gz

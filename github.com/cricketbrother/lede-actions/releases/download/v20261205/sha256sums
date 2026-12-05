@@ -1,0 +1,13 @@
+5a5f96faa6ea91b1b854dfa51acd64e57f43f529520f00ff3cf43aa4538bf482  config.buildinfo
+b54ee15b2fb5225018cf6dd2e980aa112314dee4420aadfb42d95485851a4247  feeds.buildinfo
+82d98de469ac63c3c519a7500dff01c1ec8887bbc2bbad4725d5a608b2cbcd17  lede-24.10.5-r0-cd2addbf-v20261205-x86-64-generic-ext4-combined-efi.img
+e0158b84230ccda4ab945a5b83bdd3c672204ea9e37b55217dbc70c7505e0281  lede-24.10.5-r0-cd2addbf-v20261205-x86-64-generic-ext4-combined.img
+15dddb5a4d8ba99c56b7eb5eb2d8330e334a913bafb545a60e15128c5ebdc2eb  lede-24.10.5-r0-cd2addbf-v20261205-x86-64-generic-ext4-rootfs.img
+2c08de49937637bb8ae4308d3962db58f5c3a345f2d140d63301c0b7f0b22a72  lede-24.10.5-r0-cd2addbf-v20261205-x86-64-generic-kernel.bin
+35905a26a7326184dddc86a085c722bfa4e5d79f84c358fc64af9d4513ca5a46  lede-24.10.5-r0-cd2addbf-v20261205-x86-64-generic-squashfs-combined-efi.img
+28e3d2096b40fac2e60caf2451f24f514e81b343bf1fcf79d56590a392e54fd5  lede-24.10.5-r0-cd2addbf-v20261205-x86-64-generic-squashfs-combined.img
+9eef26d61fe0eb5240d3df0a587888376f845253b59fcf6ff2c720239e9c5727  lede-24.10.5-r0-cd2addbf-v20261205-x86-64-generic-squashfs-rootfs.img
+a8584e7d1b50515e40ef5e31cb45ba693e9984d0d02733801d8ceca339debf7e  lede-24.10.5-r0-cd2addbf-x86-64-generic.manifest
+113cabeb5dc09d79ea890f571d268f9bb969c34acfbc1c33426a715f6e8bfa12  profiles.json
+584d5b11798b7bbfabd41007fd9a210a3499b67d1c3b647fd4a590b23db0d648  sha256sums.new
+8775be099fe66d47687f1c530e5b214b84c2a983fc20bc877a009a6d3c7a0066  version.buildinfo

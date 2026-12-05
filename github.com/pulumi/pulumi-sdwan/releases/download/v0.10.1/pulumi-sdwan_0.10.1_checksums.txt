@@ -1,0 +1,6 @@
+adcf9237ba98a1c0874fa1b5236ffdf799fe78e2  ./pulumi-resource-sdwan-v0.10.1-darwin-amd64.tar.gz
+c1ad2612b846c2403a22e3bc5a374df3a2b3c112  ./pulumi-resource-sdwan-v0.10.1-darwin-arm64.tar.gz
+6b4ab19e2ea69ac464b73529900ac4900fc9b36b  ./pulumi-resource-sdwan-v0.10.1-linux-amd64.tar.gz
+ab83dc84775c56e99a3eb18fb738eee8d6410f36  ./pulumi-resource-sdwan-v0.10.1-linux-arm64.tar.gz
+16e54b0c6ac7c35a09c903a313de04fdd68fffad  ./pulumi-resource-sdwan-v0.10.1-windows-amd64.tar.gz
+56d74c4def802c8f498ff84dc9e40450690faa2d  ./pulumi-resource-sdwan-v0.10.1-windows-arm64.tar.gz

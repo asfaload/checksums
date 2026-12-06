@@ -1,0 +1,6 @@
+27a16b5232c229ddda86700429a95d3665a8963d  ./pulumi-resource-cloudflare-v6.25.0-darwin-amd64.tar.gz
+96fa89e1892dc0b43d4d3acb7ee623ae05d0be08  ./pulumi-resource-cloudflare-v6.25.0-darwin-arm64.tar.gz
+367713a4bf9669d8b1ff4f3aa58223ef8200e550  ./pulumi-resource-cloudflare-v6.25.0-linux-amd64.tar.gz
+f1ca84f209f05a943a0624dc1203db9ec7e4c394  ./pulumi-resource-cloudflare-v6.25.0-linux-arm64.tar.gz
+89f1bb95d3eb5eac93933768a172781bece6fe1e  ./pulumi-resource-cloudflare-v6.25.0-windows-amd64.tar.gz
+bb13cf4017884fc98ed92db72a89b37c4843a16b  ./pulumi-resource-cloudflare-v6.25.0-windows-arm64.tar.gz

@@ -1,0 +1,6 @@
+4fcd0cba66c05980b10acf93943e34c11c3fbac8  ./pulumi-resource-aws-v7.56.0-darwin-amd64.tar.gz
+2e5a32ca39dc13f80742ec3194fccef93dfd2c96  ./pulumi-resource-aws-v7.56.0-darwin-arm64.tar.gz
+6d7b844d5cf196c2f0d951b40e1124c68cc1d60e  ./pulumi-resource-aws-v7.56.0-linux-amd64.tar.gz
+459452bf55a45331c3349d505cf23dad7035c59d  ./pulumi-resource-aws-v7.56.0-linux-arm64.tar.gz
+174038abd00bd335f6794cfea20bdf1bb229d3cd  ./pulumi-resource-aws-v7.56.0-windows-amd64.tar.gz
+bc3d48ac30c107192257e3a8c2fe76a359198a3f  ./pulumi-resource-aws-v7.56.0-windows-arm64.tar.gz

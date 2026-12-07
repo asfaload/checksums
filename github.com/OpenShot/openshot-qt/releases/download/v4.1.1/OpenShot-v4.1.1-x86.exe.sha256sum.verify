@@ -1,0 +1,5 @@
+Run this command in your terminal in the directory OpenShot was downloaded to verify the SHA256 checksum:
+  echo "f2eab57398555453a62ae75730a92cca9b004c94c9b0c768281da0ec99ee42b5  OpenShot-v4.1.1-x86.exe" | shasum -a 256 --check
+
+You should get the following output:
+  OpenShot-v4.1.1-x86.exe: OK

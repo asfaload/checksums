@@ -1,0 +1,6 @@
+39d592562ff2806c541c18062dacfa41c5f41c62cbc62431ecffd36d5d00c650 *docker-immortal-config.buildinfo
+9b23a4177f932f6d677bc83d16eb5211bf6f118f46f273eec14a905debcd79e3 *docker-immortal-packages-server.zip
+8a358a9c05412259be8bd828d3dc23a8ea9b4f1e7fa977b598836085f1e7d4dd *docker-immortal-x86-64-ext4-efi.img.gz
+84384d3f294f0384be3c8fb6c3c3c02b9da6adad28ae2bd0ed9afbfa15080213 *docker-immortal-x86-64-generic.manifest
+ed3db3d9fc8e94f40a05885cf1abcf62a8c24c6715a9e6f96278a64b9d2d824c *docker-immortal-x86-64-squashfs-efi.img.gz
+036740ab12b09b834071edb15824252a666de48df206ddbf4f1076dc9eab8e1e *immortalwrt-x86-64-generic-targz-rootfs.tar.gz

@@ -1,0 +1,6 @@
+99c0acb22c568a609c75bf031191062ac5b8db48  ./pulumi-resource-grafana-v2.47.1-darwin-amd64.tar.gz
+2bedd42f1c78b2e9af7d3bf69306783e2d70918b  ./pulumi-resource-grafana-v2.47.1-darwin-arm64.tar.gz
+6a3dac98b8a228c03d350c5933eb24937ebb3728  ./pulumi-resource-grafana-v2.47.1-linux-amd64.tar.gz
+17f665997ce10612e5a27dde7b5a76564a636bd8  ./pulumi-resource-grafana-v2.47.1-linux-arm64.tar.gz
+7b5990f7186533bd7a21b6d270c8eb71d6108daa  ./pulumi-resource-grafana-v2.47.1-windows-amd64.tar.gz
+696ec4fad967ac1f24baa7db59fb149aa76752d6  ./pulumi-resource-grafana-v2.47.1-windows-arm64.tar.gz

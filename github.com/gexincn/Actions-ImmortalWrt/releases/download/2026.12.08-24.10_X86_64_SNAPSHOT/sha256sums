@@ -1,0 +1,10 @@
+7b863cff80ac5b96fdf76895c274e148aa1c627298b48a367936ed38c5af3c94 *2026.12.08.14.27-immortalwrt-x86-64-generic-kernel.bin
+ed721866b9fae302878af3587c07cacde6cf7282a079e4d83b3165eeac009307 *2026.12.08.14.27-immortalwrt-x86-64-generic-rootfs.tar.gz
+f90f860380160243a85a394a6bc06b60c0abd8c6155abf431ab99542865e52ae *2026.12.08.14.27-immortalwrt-x86-64-generic-squashfs-combined-efi.img.gz
+e420e38d43f5409f572a8ec388c0dc47dc6bc19996cace90c945342399e4be70 *2026.12.08.14.27-immortalwrt-x86-64-generic-squashfs-combined.img.gz
+aa084e5cfd9aa55b23d3004f55f043cda1d4f0adf436748505bf764d06602386 *2026.12.08.14.27-immortalwrt-x86-64-generic-squashfs-rootfs.img.gz
+ab26b8acce9dc8396320ff26ed23ef39ad9a8d14ee3474e57cf89159ac01ea5d *2026.12.08.14.27-immortalwrt-x86-64-generic.manifest
+9a4d8a3885970adf09ac5a96a5e41f1a7649001851227d03cf9362de985e53ca *config.buildinfo
+f4d753d6d3c3964e3889c2fb3f60634b13bfef02e0df7d5486a27364387e95c6 *feeds.buildinfo
+2fd532b70f6195f016e143f3fde71dec4653e71da382ed9f9fc7765b71419433 *profiles.json
+07e5e6ca711595bdaa322d4979356fae2dde828b7ec8969acb889f3819fe7fe6 *version.buildinfo

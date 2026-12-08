@@ -1,0 +1,53 @@
+# ===================================================================
+#                      NOTHING ARCHIVE FIRMWARE
+# ===================================================================
+#  Model:        Pacman
+#  Build:        Pacman_C5.0-261203-1127
+#  Source:       https://github.com/spike0en/nothing_archive
+#  Webpage:      https://nothingarchive.tech
+# ===================================================================
+#  Notice:
+#  Firmware images are property of Nothing Technology Limited (OEM).
+#  OTA payload extraction, incremental update patching, partition
+#  image generation, and archiving provided by Nothing Archive.
+#  If redistributing or repacking these partition images, please
+#  retain this notice to credit the project.
+# ===================================================================
+
+87bd7d3235ba7349793fb01fb75dbe2e6f8fe1219522cdcd30b98d6f5dce80e5 *./apusys.img
+5f1da74eb2a82fece7ee7a18a232ddeeb61ef0586f60e1b63cfaa11493952d94 *./audio_dsp.img
+22fe94f6288eb18bac7ac00e26f8d87dcf0a1d609048dfcc729d3b992644307b *./boot.img
+7efeda8970be22f1f50820bbcb1b3d3d166660a649fd0a2d7067f84afdcbcd63 *./ccu.img
+91ce00416c148401c760364f5845772cad63e38468648b19aab39dd67452e706 *./connsys_bt.img
+8fb5b1e9e57689df061e5200e9e3b60be0047697126086803a8bba818d600f96 *./connsys_gnss.img
+0925b573661665228f59ee856d2d4d81f2a9dc839292bf2a17178307636fff45 *./connsys_wifi.img
+de6a5958f2223e325284d534a4d351e2681ca095749e93ada7ef3d6458afae81 *./dpm.img
+993ba4afe844f7ee08f615fd3aa2c17779b99c6861e77e45a066dfb87cb04502 *./dtbo.img
+43a4de2e242965d6a00ada598d0d87ada899b9e7a57fac3ca6824282203a2a9d *./gpueb.img
+db68797ab357ebf02057f96cbc1ae2ec5f64ce2be307a2b78cb1e78ee79a9326 *./gz.img
+9a738e0c29a8986338a0a9d19ae13ea318556fb440117a9ef6a530f1368800fb *./init_boot.img
+635a9380e4c273ab83174394dacd44287c31a0f9f9090f50ea413556d75bc6f3 *./lk.img
+df541fb6b6d99d653887d9e07440f1aadc0d10a7705a0a5b8ff93932c61aad7a *./logo.img
+ac11740347168f9a6c8dd2ae300f332e5bd48699362c6ff1c4051a3adccf335e *./mcf_ota.img
+0bdeec3ceb056735fc152dc37a1d5efd20f1e021a0cd62ac397bbf6c5007bc9d *./mcupm.img
+c5bc2518eb15d221bc2495e38ff35de0b44028c13b70a8badbd01ca207362af2 *./md1img.img
+8667c0aeb7d7aa1e3dafa43522e6786f8e08b2d9e93a65c0e6344432a53b731a *./mvpu_algo.img
+b1a06412df4d0ff2372d53e0f932c98a27c1648180800f1adebc5415c5820a3f *./odm.img
+4c0c015c39b4b5e829c095a4d3834455b7d6c0924dbe6e1e93b23f3c84b210c0 *./odm_dlkm.img
+23cb3979280b29a1a60d4a9129b8f1b19d06281389b188d2190ef122e13041eb *./pi_img.img
+6ac203fcc340f95aa5b2e170e688df10e6b136412ead296ce60a2960f11cc174 *./preloader_raw.img
+ed0bda193003c3488e298470cec11ba86e4376ee988fe2696c89717ae7a606bf *./product.img
+5dfad7f5ca3fb59d80a28d54d9c99cf88f679b5300d53c1e8fe600f6189a457f *./scp.img
+0814d5d803493821b22980a0be7831da1964274483b89f41069d0d0087737689 *./spmfw.img
+01e5f4db6c219338f6dc463fad25a89827cace312080f81e143666fcbb05fc61 *./sspm.img
+bc5b85635cdf087fc268390cc8879af8d2fc9c4ce21f4a54bce28a1fbce414c1 *./system.img
+656bdb1face352e0c66781e88e1a1f173d5833901e990be0523e5416ee74bd27 *./system_dlkm.img
+8e261d968478d0b1806fad383276e4db741a5c820fc4bc47fb9c1b78084c35a9 *./system_ext.img
+62cbe42501563c4a9e962f613dcc804b350c98dca38043aee401d4cb0cedc34e *./tee.img
+5f5234131f2eaa528b0151bd23dcc3dba4386b63e3558105e46aff17a2a0e4ca *./vbmeta.img
+898892961b5d14ed9f67c09bc19b15cdd4a09f6bd82725506d5a7a7be58c808d *./vbmeta_system.img
+548c852c2f9168f53a732b068768e961fef1775ba509ca5a6d3ca94e4611e35f *./vbmeta_vendor.img
+cee171055b29d6372694014190cef6122dea55c1b655a606600dd8409484a0a5 *./vcp.img
+7b5f3f9365fe9f04aabd4107efbe8f0d8967562a0ba0845dedb23f4fc7aa9933 *./vendor.img
+f1dcb850ca252f0a6f37c8f550254b4662cf070baf3039422d91b4fb7ce74092 *./vendor_boot.img
+068c3047751249df322014020488a1efbff8cbc2239cb3effda75f8e53b58c59 *./vendor_dlkm.img

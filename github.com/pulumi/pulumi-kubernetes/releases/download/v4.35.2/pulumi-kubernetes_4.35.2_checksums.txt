@@ -1,0 +1,6 @@
+e58432152455d273cc2b7243e2b6f69851aa065725572762773668d69cd16cee  pulumi-resource-kubernetes-v4.35.2-darwin-amd64.tar.gz
+ae7695ec4b94b92e6676b7576e62aa3e60aad58deef0a69aa07bab052de2c0cf  pulumi-resource-kubernetes-v4.35.2-darwin-arm64.tar.gz
+fa06ad21ba94f8dfafa03365d981737bd21f1005ae7c8b36809dfccf686989a1  pulumi-resource-kubernetes-v4.35.2-linux-amd64.tar.gz
+e802a8b5e94d9582b0bc2bbbd2cc905925a1216238e6389594901c27f373a230  pulumi-resource-kubernetes-v4.35.2-linux-arm64.tar.gz
+23f1b7ef1d90b635f131d81f3abaf1f281be4cd884572e71240c5a419ecc891e  pulumi-resource-kubernetes-v4.35.2-windows-amd64.tar.gz
+fb62803d98bf877ea80214161f1971489113b471b101f245ebdae5e3eecf4cae  pulumi-resource-kubernetes-v4.35.2-windows-arm64.tar.gz

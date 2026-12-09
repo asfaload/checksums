@@ -1,0 +1,57 @@
+# ===================================================================
+#                      NOTHING ARCHIVE FIRMWARE
+# ===================================================================
+#  Model:        Metroid
+#  Build:        Metroid_C5.0-261127-1550
+#  Source:       https://github.com/spike0en/nothing_archive
+#  Webpage:      https://nothingarchive.tech
+# ===================================================================
+#  Notice:
+#  Firmware images are property of Nothing Technology Limited (OEM).
+#  OTA payload extraction, incremental update patching, partition
+#  image generation, and archiving provided by Nothing Archive.
+#  If redistributing or repacking these partition images, please
+#  retain this notice to credit the project.
+# ===================================================================
+
+d0149dfc6dc35d53fef7106a5c2cac3e129ea14d86bc11447dfdf5540f910881 *./abl.img
+3017029b4d3e728e7a89244245de864bb317a0109ff8d5e7629f896197b7b46f *./aop.img
+7b997a480d1ce07a57602b7270e3402be9464f85ad591ec74c8e70d17efea111 *./aop_config.img
+d9197e3212df226668939f5e91cec55e7ee7751569933f6855841dabbb32e06f *./bluetooth.img
+0bf5a77011a17d3755e8f9d35968e2d54efcaadfea4deca190aea4d49d2d0f09 *./boot.img
+aed828d2df9147a1986d33c3326bb89b9040ad50915e6ee3ecaf28049733f59a *./cpucp.img
+1ba99b8c8819c9beb3098f1fadf9b2cea99f231447a2cf0baf400e331e572ba6 *./cpucp_dtb.img
+bc74fc1ee940728314a16a07fed5e57ba6a1ce2309988db934e0b5ddd98de7c7 *./devcfg.img
+bb1b99a08b64feb26dd0072516b32a662a2706c5ab58e3fe7c79f952a06154ab *./dsp.img
+af71f5f1b0acac77f31346f070cc5afc24c5cfc75d694597578668e61dd6dc7d *./dtbo.img
+e394c840c94da8049b3e11eea80ccca3abe923323ca3690f4e0d750c95641aa6 *./featenabler.img
+102044c6323edabb01e513168128bd423e2543e7430ebf523efbc9d77aafa290 *./hyp.img
+3ac2aa7c362127900dd60ad06dcd1d1205ecffc8ddefc978e7cda3d2826c2cc7 *./imagefv.img
+933aae9bf7831c6e93cc90a11a311d52e6b972db671f374ac69a7e2f1284a07d *./init_boot.img
+3e555364aafe27e5e817c133443e68f97770d65f3729d3af82006ee8a8a06382 *./keymaster.img
+4ce5072a7a25443ddef60550fa3fbf36fad0ab523e956f0a32d1e83b7564fac3 *./modem.img
+713aeb18d9505f2d8e2625c29e2bc656a8a58c2cbf6b52e45054f76e1651b2bc *./multiimgoem.img
+39ab3483b400a4d76b86bb5ac059693ddb2243e956a8fd7a45320c8b83c42fd8 *./multiimgqti.img
+41c821bd8d42f427f2cd65f817ec53fb8888fcffcf3e63168f5888b0484cd51e *./odm.img
+8d5b988005dc99fc32ec0b40c9c6c00a01910de41f07d8f2aa09e7f4a879f383 *./product.img
+6420314261778d47f0d8b53627f4b3ef4c902fcfcad50f09b1fd6fc7e362a313 *./pvmfw.img
+532d51c8fafccdfba0be6014f582889ef364602076e7fb98dbeaa59ae2e613ce *./qupfw.img
+0b1d5a059d0f03eda665cb4689f8c7c0fe8beaa85da30d9d54cac8569ebe1449 *./recovery.img
+24e9ee6886ddb5c57267ba3b81e7acdcb2649c786079e86dd643c9654c3efa1a *./shrm.img
+81c3a4be6fab53f104cd094be3048e560a4a37fd97dbd6150eeae4b2e35f813f *./soccp_dcd.img
+d8adff7918a552da78db8f74300ff192ddc6e24944460a2703302ba5f74e76f3 *./soccp_debug.img
+bbaa3313569fa1f43e70897d35b05964084eabd9f4b169cd1048f0695d4e034b *./system.img
+c023b0594785102ce8ec8db286cebace8d4856d73bcccceeb7360431406d7213 *./system_dlkm.img
+0c8c88eb0eab5b99b15f3e1243786f75847b9d65ab18a29d8568192a06c5218a *./system_ext.img
+75250b15bb0c816ca27b0e5cdafa88e31e66dcfb42755b1e0f69729c0824a581 *./tz.img
+79e1cfc0ee0441ffc772e8a170a1551d6cfec124094f812dacebba58ce1189b1 *./uefi.img
+5470b33a3f709c7b029b7fb07b50491dfaf5fc0a15b426d003d0e76e6282028f *./uefisecapp.img
+55cced8b2cb35439f57340124d81a30a314bd11148db6cfce974db6e3f82f3e3 *./vbmeta.img
+718d837403d2f19ce664562b38d963789fb2e36d538b989bb007cfec800bcddf *./vbmeta_system.img
+20156a7285fd8c96c30aade2ccbd0fe38d7251ebe39c1af367f86d564c3e027b *./vbmeta_vendor.img
+378ccc33f70ea1598e923b9f51d778eb4ba22dad908a27da445b7a477c810941 *./vendor.img
+2378781d72564fb7b703ca1940cfbf8a3fefcd4f125aeabd80ce4cbffeba5614 *./vendor_boot.img
+946b3a0a4181b81b7b458b859b3d6b4a5bc779082913c6b8bb235130acfb8210 *./vendor_dlkm.img
+629973a95b5b2ab644ae4c52c48e620d12f91686f03327effd1195e38b15b878 *./xbl.img
+db110360fa75ae07900b339eec216bc89412d4281f2eae774def439aede2760c *./xbl_config.img
+5e0f75105d5437e1ef789293367e34b7718c0d3838866fa03e01c13996a17ad1 *./xbl_ramdump.img

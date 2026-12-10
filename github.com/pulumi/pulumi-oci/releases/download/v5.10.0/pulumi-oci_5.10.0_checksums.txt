@@ -1,0 +1,6 @@
+eb874f6023ec697cfbd4731bdaf41c57122c2488  ./pulumi-resource-oci-v5.10.0-darwin-amd64.tar.gz
+9c091d1a7e6744a3129524413b327340e17af80c  ./pulumi-resource-oci-v5.10.0-darwin-arm64.tar.gz
+fa3ed492f332ea1b9130f7d021ae269ad129f199  ./pulumi-resource-oci-v5.10.0-linux-amd64.tar.gz
+f67a1a96922e177a19b1403a427f297c4e8378ce  ./pulumi-resource-oci-v5.10.0-linux-arm64.tar.gz
+0ab2ec66d0033c7751686022ef3f53b81f25c6bc  ./pulumi-resource-oci-v5.10.0-windows-amd64.tar.gz
+ec2cadd5ac692cacd49a09bf006c2d2e0b33d454  ./pulumi-resource-oci-v5.10.0-windows-arm64.tar.gz

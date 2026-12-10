@@ -1,0 +1,6 @@
+8a29ab5de83bf065e72e0154385750e3a92fe538  ./pulumi-resource-eks-v4.7.0-darwin-amd64.tar.gz
+a8b1290ca4df3c1e705d079097f623fa7e9c3428  ./pulumi-resource-eks-v4.7.0-darwin-arm64.tar.gz
+c887399cf2a9eb91bf7d5874249434ef6a3395fe  ./pulumi-resource-eks-v4.7.0-linux-amd64.tar.gz
+0a634e59c6478229f31d2ef21f2e5acfb8bd28fb  ./pulumi-resource-eks-v4.7.0-linux-arm64.tar.gz
+e78ec96b6f22e3b5cff54aed3257b3ce3ed2a5e4  ./pulumi-resource-eks-v4.7.0-windows-amd64.tar.gz
+ff2a1e211914139a89c7802ac211508a82c7adf1  ./pulumi-resource-eks-v4.7.0-windows-arm64.tar.gz

@@ -1,0 +1,4 @@
+8a57b8050b58366b356df9a9c941ba94f905e1ee500e6816f8cda3556df22c55  source-controller.crds.yaml
+d9bd1d36d94f6b99ea2b9db5ce93ebfed63ddc17f9ca9d442eb34a987992754d  source-controller.deployment.yaml
+719e3ca561d4709b949b8e002180f7bba9dcc0cb5dfc99b66a8beaf110eee781  source-controller_1.10.3_sbom.spdx.json
+8b7be28ec6148638e01346ea739838a1e9cfe3b626eac9fd889a01933f616c2b  source-controller_1.10.3_source_code.tar.gz

@@ -1,0 +1,6 @@
+395e438a48e857a5109091bca3c0fd2c0f60f5f0  ./pulumi-resource-digitalocean-v4.87.0-darwin-amd64.tar.gz
+37a0df24a8d0a410f84f2c97b0dc53f28f26be8e  ./pulumi-resource-digitalocean-v4.87.0-darwin-arm64.tar.gz
+b95453d883f59a8f073709c1e7c6b88b3bf0afd6  ./pulumi-resource-digitalocean-v4.87.0-linux-amd64.tar.gz
+c3d471ec2b7151198f07445052248a9bb42201bd  ./pulumi-resource-digitalocean-v4.87.0-linux-arm64.tar.gz
+6bb1ec4ea7369e30dd4677f336baf14530bbccee  ./pulumi-resource-digitalocean-v4.87.0-windows-amd64.tar.gz
+c88b9475d860c91213fde96e216cae725c3e1580  ./pulumi-resource-digitalocean-v4.87.0-windows-arm64.tar.gz

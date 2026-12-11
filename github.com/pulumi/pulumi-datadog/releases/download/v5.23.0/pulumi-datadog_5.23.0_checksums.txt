@@ -1,0 +1,6 @@
+755e112193395b6282444061887e32321da7bea7  ./pulumi-resource-datadog-v5.23.0-darwin-amd64.tar.gz
+ea75211ae64979cea94c9959ccdb84a333ee20d0  ./pulumi-resource-datadog-v5.23.0-darwin-arm64.tar.gz
+dffe221d0b9ebbd119f6918303523232f0bda84a  ./pulumi-resource-datadog-v5.23.0-linux-amd64.tar.gz
+24b5e20b98dd7a467c7d77358940759361263268  ./pulumi-resource-datadog-v5.23.0-linux-arm64.tar.gz
+612fa3d751d1d78058b3687ffbf9a4b929a82deb  ./pulumi-resource-datadog-v5.23.0-windows-amd64.tar.gz
+2efa685aff8b6fb0ff95800b75a301132506d95f  ./pulumi-resource-datadog-v5.23.0-windows-arm64.tar.gz

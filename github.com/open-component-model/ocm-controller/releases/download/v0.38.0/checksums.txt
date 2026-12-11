@@ -1,0 +1,5 @@
+03b5214103d4a42955d48a357a1305ba5d5faa9803af8b3946af7898f4810219  install.yaml
+e8bb53f30dd6cb22c96e3ecbe1c3e8d0bd1bd14395f9c1fddae628dc3651af67  ocm-controller-0.38.0-sbom.spdx.json
+bff803a1079b39bec42461f3e1181e71b2439009beba867d2fdae69ca71cf049  ocm-controller-0.38.0-source_code.tar.gz
+0429ef69b835daba2fc06bbdaebc2b15a5de04ebed74d62f24ae2d998703f6d0  ocm-controller_Darwin_x86_64.tar.gz
+6c3e940cf3d2fcc1d29e2ba3c016b196662ff6de4cb941c119924a0f2082798a  ocm-controller_Linux_x86_64.tar.gz

@@ -1,0 +1,6 @@
+75a176fdf10a0ee74507ab5418311885de57e678  ./pulumi-resource-venafi-v1.14.0-darwin-amd64.tar.gz
+f392ce83a59be3930effc41c82b3f18a2299b649  ./pulumi-resource-venafi-v1.14.0-darwin-arm64.tar.gz
+d445f263f0d8daa79c9c4ed7c58bd47b943f3c9e  ./pulumi-resource-venafi-v1.14.0-linux-amd64.tar.gz
+cc2e3f328c6c0148b5e8777dbc9334d38d695f78  ./pulumi-resource-venafi-v1.14.0-linux-arm64.tar.gz
+4832c24b126a1d86839adc796c5eb8b7ac3aab62  ./pulumi-resource-venafi-v1.14.0-windows-amd64.tar.gz
+243cd15ef629f9cb5a272968f65f50808523eb3b  ./pulumi-resource-venafi-v1.14.0-windows-arm64.tar.gz

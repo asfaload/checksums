@@ -1,0 +1,6 @@
+41030b36683805a269d84863adbbe6615cc59b49ac2de77b810841192bb5a05d  vault-kv-search-darwin-amd64
+dcbac033add23de449a8a7ac112d5af64d48fdd79cf99af828d8041914290e95  vault-kv-search-darwin-arm64
+2f11dde2a5aaf506167c6e637158f95f3e8b86eee462ebe24832133a41792fa1  vault-kv-search-linux-amd64
+5556daf1ccf32bd5cded9c0a35cc57612e6ffec32a22cbb52bc2755a3729557e  vault-kv-search-linux-arm64
+aafb523b107d620c6ac3d105e309daf551ff9d2a355cd89594a6e5c0457b3fb3  vault-kv-search-windows-amd64
+5dec0d313387f82cb414896402399cc24ecbbe6a48ea130bff02afdd3f907e3f  vault-kv-search-windows-arm64

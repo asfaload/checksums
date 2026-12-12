@@ -1,0 +1,6 @@
+1b04f980dd0b30cdcb0ae7302408e499214928f0  ./pulumi-resource-acme-v0.23.0-darwin-amd64.tar.gz
+a300d4837fbc91cb0d56caa02b5357791e1630eb  ./pulumi-resource-acme-v0.23.0-darwin-arm64.tar.gz
+920b5d464ca97c1a96aaac83ee454db1b1d5e2eb  ./pulumi-resource-acme-v0.23.0-linux-amd64.tar.gz
+a63ccdb89f32f4b5fdba044ef90c7460ec26e8e0  ./pulumi-resource-acme-v0.23.0-linux-arm64.tar.gz
+fc7162430248723958472410d50b3822df7e29bb  ./pulumi-resource-acme-v0.23.0-windows-amd64.tar.gz
+92355863d9779e9be1985c5897351240744cf1fa  ./pulumi-resource-acme-v0.23.0-windows-arm64.tar.gz

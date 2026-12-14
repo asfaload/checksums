@@ -1,0 +1,8 @@
+c3eb558769a0505fca8b83a5d8af3089749ac1397ce529bf02e8bbf9bd35e6a6 *swiss-qr-bill-decoder-aarch64-apple-darwin
+83138cf9b83ff17e19f2ca21b5fb68046e28a405e88edf7f2c08034564188df5 *swiss-qr-bill-decoder-aarch64-unknown-linux-gnu
+983a1d58e7d17832c149b9006ba16d7c8cf1ee6683e9fcf798b4bc4b518655d5 *swiss-qr-bill-decoder-aarch64-unknown-linux-musl
+b99626ccbe23144d2ab15ec39afa9be204cf49086df462ebe1e1bdad19a5bf9d *swiss-qr-bill-decoder-i686-unknown-linux-gnu
+3cc6771cad4df8af3cc3098b608e6e0aea212bdff82a022d3f3f6e33b278891a *swiss-qr-bill-decoder-i686-unknown-linux-musl
+a6a936a0142bef941b6fc6af0056c2515a0bbb7d54144dab36c12044f84be6c0 *swiss-qr-bill-decoder-x86_64-apple-darwin
+abc38a48041db0658c2dbe73edbb0e455dd4847da5cf7dc84ffbd12dce3d9fbe *swiss-qr-bill-decoder-x86_64-unknown-linux-gnu
+99621d4b07a67ba8424f0cb188eb81c87551ac3a45187227ade0ea432bb7394c *swiss-qr-bill-decoder-x86_64-unknown-linux-musl

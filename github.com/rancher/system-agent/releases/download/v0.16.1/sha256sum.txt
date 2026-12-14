@@ -1,0 +1,4 @@
+8df0997866ffa6f913751e083fbebdad3e219238ab1fa5e8ab33cca095a6e834  install.sh
+a542d0b14a7c1bd7b9b16e5415c72096dd8ae87d08aef1804f9759e80569bb89  rancher-system-agent-amd64
+6a2d0ea3a40ae6fe81675de39ed85f7d14667b035ac44cc027ecdc85010849d5  rancher-system-agent-arm64
+ded6af4d28ab396dadf3f7c5871aa06c723275f9d7a4ec2d50d0fad9f52988d3  system-agent-uninstall.sh

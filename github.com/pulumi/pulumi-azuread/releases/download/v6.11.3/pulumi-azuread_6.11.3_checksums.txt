@@ -1,0 +1,6 @@
+c546f1350cc66b35321e3a001bd4265407171c73  ./pulumi-resource-azuread-v6.11.3-darwin-amd64.tar.gz
+072465e17a637ae092209ba8125696b842bf1fe3  ./pulumi-resource-azuread-v6.11.3-darwin-arm64.tar.gz
+d978c5644ef2489bb559a72795f18695602e8569  ./pulumi-resource-azuread-v6.11.3-linux-amd64.tar.gz
+5fccc9b5db66b48a08ad8dd42bb4ee7d2a56dcb7  ./pulumi-resource-azuread-v6.11.3-linux-arm64.tar.gz
+8709703e624372ac28783decd8ca21a910f36126  ./pulumi-resource-azuread-v6.11.3-windows-amd64.tar.gz
+411b648d1594771373a55dd142a857957970a248  ./pulumi-resource-azuread-v6.11.3-windows-arm64.tar.gz

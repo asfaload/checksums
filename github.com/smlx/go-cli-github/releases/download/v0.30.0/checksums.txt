@@ -1,0 +1,8 @@
+60ae2f52878bf82402c0caec43d3f6ac33126ae9634b7cc80f28cead0c929dbd  go-cli-github_0.30.0_darwin_amd64.tar.gz
+2dbff13a9b37eae6695c218bf9af21f36e0bb12a15597b5f9099e991334ac65c  go-cli-github_0.30.0_darwin_amd64.tar.gz.sbom.json
+e10077a9169b62902ac609ab72c09d3c70db2ef92bb69cc7859a6c5bc151bf08  go-cli-github_0.30.0_darwin_arm64.tar.gz
+5d12726b4de31f2a4c33d9fbff440517679461259c570465d11b63056050a1f3  go-cli-github_0.30.0_darwin_arm64.tar.gz.sbom.json
+ac6ed977ecb0e4a56605b0ab5294a9c7bafe203bc133abbd51a00a97701aea46  go-cli-github_0.30.0_linux_amd64.tar.gz
+838eb230be022bf23ef7b8fb3940993050b491f63ff0d9fa875fb39feab74562  go-cli-github_0.30.0_linux_amd64.tar.gz.sbom.json
+dc274869e741e0171b828a6a4c8fb08ab620f17ca9437c14f28c2dd98fc1cb3d  go-cli-github_0.30.0_linux_arm64.tar.gz
+b20670c413fa99f1b4cb32a31fab9300f1f69c3aa2b57400373c37f1fe315987  go-cli-github_0.30.0_linux_arm64.tar.gz.sbom.json

@@ -1,0 +1,10 @@
+# Core Lightning v26.12
+# rev cb2f5b2ea5acd57097d50ab5f1e50d9a6416d32a
+# narHash sha256-0p5lYCrDVrzc2BtFygLzdblqWBCOlxM4WMwogIqXm40=
+# submodules true
+# mtime 2026-12-14
+# nixpkgs-certified b4fd65b198c599cbe814fcb9f42d25d021595ec9
+441a2b5fba5b5fd7e6e3e09ee55b697fa63108058a7f5e9ee206a2f1ae0f61d0  clightning-v26.12-static-amd64.tar.xz
+5ff315efad2821964199917ae166f7912cae7b863dd8d1782294f63ec6ee80a7  clightning-v26.12-static-arm64.tar.xz
+5ae720a3e0ff8f3728e2264a7869ddbeee1b9c47e9f4b9f7c15d89d1d2202460  clightning-v26.12-static-armhf.tar.xz
+80e242cd263de80957c1f4f74c21075db15aa2ea3dc64042fa6cb682f02064ac  clightning-v26.12.zip

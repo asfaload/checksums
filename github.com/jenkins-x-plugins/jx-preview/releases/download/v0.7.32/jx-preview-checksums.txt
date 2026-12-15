@@ -1,0 +1,10 @@
+3b5f1e1822b43c6b30049d24a7ece1efde550a6a56380c6273d0b34c698fcaea  jx-preview-darwin-amd64.tar.gz
+89bbcd5634452a95314b4591db19d710110a154caa1447c4f32c622fd425b029  jx-preview-darwin-amd64.tar.gz.sbom.json
+b048fbcd964172db5d7d2faacb4aba156c70a592115ed330210820f907345770  jx-preview-darwin-arm64.tar.gz
+194df031e0e7cf582f996815d3ee31aa3b7688949d4d3989424fd23812ebb4a1  jx-preview-darwin-arm64.tar.gz.sbom.json
+30b1d494a9becc4b70e97bd58fdea510bf6bd711530b09a1b1bdd1706e600ded  jx-preview-linux-amd64.tar.gz
+a10c05067c10f63ce43aae13e0b5a8074c6733e5595d6b6b830cbe07e85566ed  jx-preview-linux-amd64.tar.gz.sbom.json
+0ee45265129ad8f6137ace91326f2e4adff02b13b0d867e0084a591f79d679f4  jx-preview-linux-arm64.tar.gz
+ed5c4ca5cff698eb15b8fd208a405758de549dc2dddfe55704f8bc35b939a291  jx-preview-linux-arm64.tar.gz.sbom.json
+04540d1d9981eaeaee09d219c67e66231bc3641f2a6c529ee03c0a39d4a1ef72  jx-preview-windows-amd64.zip
+b9bd191a42e9dbd383e3567bb3527c9e83e47749468fa43e00d2b3f1736deaae  jx-preview-windows-amd64.zip.sbom.json

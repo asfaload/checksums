@@ -1,0 +1,54 @@
+# ===================================================================
+#                      NOTHING ARCHIVE FIRMWARE
+# ===================================================================
+#  Model:        Frogger
+#  Build:        Frogger_C5.0-261209-1814
+#  Source:       https://github.com/spike0en/nothing_archive
+#  Webpage:      https://nothingarchive.tech
+# ===================================================================
+#  Notice:
+#  Firmware images are property of Nothing Technology Limited (OEM).
+#  OTA payload extraction, incremental update patching, partition
+#  image generation, and archiving provided by Nothing Archive.
+#  If redistributing or repacking these partition images, please
+#  retain this notice to credit the project.
+# ===================================================================
+
+ca9c5a4b0fcc1df367b0773e5607e2272f2bbd397f435ee10f66a6fe94b7f6bc *./abl.img
+84f8f69509eee9a5ead423b57f2bd73ecf23887fc4d376defd1bcb2257334db7 *./aop.img
+ea8f4df5c3710d247ffe04e9660179f32514189ef306031649c9bad185823167 *./aop_config.img
+257108ed29c65474a285808b1531e58e7d4e877a2c08fcaa6bc7a720f8b0f5f7 *./bluetooth.img
+688ad5b22de003ef943d5ba4a050f4cd83d6595cb9b62a4fa10cbfb18f5906d4 *./boot.img
+8d5ba949014c9defe7b89aa7f9c9ae542aa3179457888552fc4524d96620e2e9 *./cpucp.img
+27cc1f6ef4c180ed83a4b4474c216063caf61ad98f7f7b61fa661bb521b27a25 *./cpucp_dtb.img
+c78666db6b3db88b863889818030dbcdbd52031acaa972bde4f553e4cf2769a8 *./devcfg.img
+2a32b3331bfd220cec3eb6bb0fee41c54b9d78ad18f923185155bb3a1853c0d5 *./dsp.img
+6b0e43f1ad7f15815f285e03599e2a7dc68bf74c927bd3c59a443c0d10ab938b *./dtbo.img
+2c90ee1a6da4659c3cd841a7931dbb1334c5655c76ea79d8afcac03969439234 *./featenabler.img
+1c55e024e1346dfa1f855f43a0c256ae14e42e92c33bbf1796603f53fe6de254 *./hyp.img
+3c51536962808df97c592ac2069fd7f3a6a85ce2520af5276f528ce2a0590dbe *./imagefv.img
+92737f8e37c1d821041b61058e307fe45ab1cae7a6b0551dc59c36016332ad12 *./init_boot.img
+15a3727496189fe8b363c017208001be77f14cc99908e968b656942eb604a155 *./keymaster.img
+47e81101ef0250530f1269c9ecf38c4eb72c6fde256ec8a652ca224e20ba32d7 *./modem.img
+3d0d6a6df329e31e8147350a4ea373f549bedbe6176000115f4e5c4381ef7e71 *./multiimgoem.img
+36ee2ff2f5897aa4374585c1a64f1fc659d984b8cf835bd435287ce656705a9f *./odm.img
+d64ca5e5fb1b454273ecbfc86fefe99aa59b1ef3b504f681b83f15582e41b176 *./product.img
+79bbe34bc41942268e4dc3382304855fbfbc6b614fcefc8e58b36aa83652ac76 *./pvmfw.img
+4ed8ab9021bbc27e73d338f1c423bc2e94c8a6fca1d2bc8bb633365045f65320 *./qupfw.img
+f0e26d494f3f6cbd05a07e9df3e079cd09ccc68bd966dcd466ba6d38c1a85640 *./recovery.img
+da38417230dbcb5c2216a963943b8a1f7fcbfdd0ce79ec6c286eba81a9d0038f *./shrm.img
+36467ee1c4bd6a68ca5b9ffa59162ff6b60093e3ec915e06c617902ca46cdfc3 *./system.img
+805d78f608710a6f3cbe7b4a5b9ac2e562156520f8791f61def53145c565bc01 *./system_dlkm.img
+d35b5a750761262a43558b8d589ea2a00d36e5cd30874e470410e5a4d0df2a76 *./system_ext.img
+04e92d68b96fc950fb83171dae91f47ad0661e2cde5522888590dc167e00635b *./tz.img
+d739f26d7289a8fb327707b886bc025dead1b92fde9348b6efbb5fa45ccfc4ce *./uefi.img
+0b11033a17e09711cbc651522193489a01e100bf8ce6ba340c4717edaed517a2 *./uefisecapp.img
+824be6a242a0b906ef01e93aff326d8b59ef7cd647317c357331adc01f05758f *./vbmeta.img
+1d97a66377b504103f7c8f1d51aa14d29a6678e98e66794c9262c888276bfba5 *./vbmeta_system.img
+50e975626fe7164ad23f3c4fa65faee549a27dadae02122a22e226510e41e288 *./vbmeta_vendor.img
+3c2652499e57499bc81115d4e5849f30e25fe8cbd20b2413860f002b51f889a3 *./vendor.img
+c36f2fc053297a9289e98af1248ca7cfdf5fb0f7b77adb9928226dfa76d78534 *./vendor_boot.img
+4b927ccf45265efc9938c79559612290f524a04f74c1cea918fb6cd69e8957a9 *./vendor_dlkm.img
+216a718a189687d630904d8ccb12b5bf26a6645a65c104bab965343ae6e4b2bb *./xbl.img
+e3020d94c9df3e4818ff449cf1fbdec62cf468f17c4072825d5fbe1b7e0f512c *./xbl_config.img
+1726e882d905b000d74a16be7c29ecf21b429b655fa5d6abf9a350663eaf4929 *./xbl_ramdump.img

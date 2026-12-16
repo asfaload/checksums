@@ -1,0 +1,4 @@
+03db368034a5534e870e59822be5073c3ec64088b5488c68a332e4a4f8f23885  compose.release.yml
+a302fb5ae544289d35aa0b7966270715e8a6882e016f7b91d4e910552b04c85d  tws-compose.release.yml
+11fb1bb2b116a595b070b5425cff77c4845fbc53423f9a7774802ea96f901521  ./ibgateway-10.54.1b-standalone-linux-arm.sh.sha256
+c3579802639f582bdcfd6cfab1ce6e13a01de7dbfc340185693b5ea3ff7ef738  ./ibgateway-10.54.1b-standalone-linux-x64.sh.sha256

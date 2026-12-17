@@ -1,0 +1,19 @@
+79eafb83b196babc660f538435de1db18919966d9a77f1e1684b49f4787842ca *source.tar.gz
+96d7d389ffea673a1e5e2c4123a47eb59ea5726af0ffa120f9f7e3925afc2d0b *ty-aarch64-apple-darwin.tar.gz
+2a5545b2275ccaaff7e77967090c321ca4473c6005e1e7eb0f936e36aa7c86d0 *ty-aarch64-pc-windows-msvc.zip
+c36bc9968dcc9dd8788bd220eef0b3d988e9e160cb4326ef43fb2796466eddd2 *ty-aarch64-unknown-linux-gnu.tar.gz
+d346323aa67b1d38c0f4479ba7d649058e3affa90287ea03a42788a93dc2e431 *ty-aarch64-unknown-linux-musl.tar.gz
+8481ffc6accf96ced74e6c0209e9e3e552648206150f1c6b429fc06d33b3477d *ty-arm-unknown-linux-musleabihf.tar.gz
+9a379c083bca916e7ebda289c1d265be93a06237b45ffc91cd15d5cf269749c2 *ty-armv7-unknown-linux-gnueabihf.tar.gz
+a0b0f3c77e9781f4ec56ddd5ecceb05fd774d044818286b006cc7f533e85f5d2 *ty-armv7-unknown-linux-musleabihf.tar.gz
+fa38fc35226d03f9aea4d2afd909214e1879d6c132fcb8ad404c71c003bff897 *ty-i686-pc-windows-msvc.zip
+c4fdfbf14d64565382c146e425f6107dfba1949db5bfaa329beb342e987d4c6a *ty-i686-unknown-linux-gnu.tar.gz
+0b3c1200b82a6c393e82860f595ea806c697b3a95be2342f09d78f7efb3ab123 *ty-i686-unknown-linux-musl.tar.gz
+4d50539a5591fc45340f7195c753a60a4718b264bf5261a1e6280b717547facf *ty-powerpc64le-unknown-linux-gnu.tar.gz
+e589f497f7bf9d545da8bff5bee24a3defb065d8110a51a37c51c5727e291247 *ty-riscv64gc-unknown-linux-gnu.tar.gz
+7cd51d4e8ce34dcc3dca37943bbe08a86a271a36c5cc256b5a61217db9c4929d *ty-s390x-unknown-linux-gnu.tar.gz
+64919a4531c11e0af258d966fd0f87cb8e9db60d708885be50be695f2dce80ca *ty-x86_64-apple-darwin.tar.gz
+6178f2e7631fff8021a6cdcb89a0720ea5139c73a90c765988e75d6fbba5da41 *ty-x86_64-pc-windows-msvc.zip
+de0fbbcdecc1de7c6afc6f27719e342786113836ee1dc493c998b5a311e95e2e *ty-x86_64-unknown-linux-gnu.tar.gz
+5e399a0d6299b2781657aa3fe1602d3ec18d47a39a262dd31f00be56be0a0023 *ty-x86_64-unknown-linux-musl.tar.gz
+

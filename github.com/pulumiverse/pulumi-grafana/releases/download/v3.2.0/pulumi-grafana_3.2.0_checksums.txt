@@ -1,0 +1,6 @@
+cd4f19f54b69952a096057c6b5001b674cc53e82  ./pulumi-resource-grafana-v3.2.0-darwin-amd64.tar.gz
+220e7e627cb263e15521d955fcb7026b9089f323  ./pulumi-resource-grafana-v3.2.0-darwin-arm64.tar.gz
+19dba6fdaf11c262301fe2257eb3b51efbea7525  ./pulumi-resource-grafana-v3.2.0-linux-amd64.tar.gz
+e28c7200baa225921cb2f4ab85eadfde9a94d17a  ./pulumi-resource-grafana-v3.2.0-linux-arm64.tar.gz
+9119201bdc9f447457362b2aed6a232ab372b21c  ./pulumi-resource-grafana-v3.2.0-windows-amd64.tar.gz
+027c44a5954221832333fdd5ad1468e76cf75de6  ./pulumi-resource-grafana-v3.2.0-windows-arm64.tar.gz

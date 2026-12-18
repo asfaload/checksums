@@ -1,0 +1,5 @@
+c62944ded0e4965255ce083f9c55903be0a4d208  ./pulumi-resource-checkly-v3.2.0-darwin-amd64.tar.gz
+2fe87fe5f6fdf74f83a45a6ce1fc9b638f4331c1  ./pulumi-resource-checkly-v3.2.0-darwin-arm64.tar.gz
+faeed5fbb46bfe4a0e5d404bc8bd7e75136aec32  ./pulumi-resource-checkly-v3.2.0-linux-amd64.tar.gz
+e42e6ec3218be3e504c6b75e3ad4ab176fad6a7a  ./pulumi-resource-checkly-v3.2.0-linux-arm64.tar.gz
+d922802a926d7bc6c94bfd93f46ff9cd004fafa6  ./pulumi-resource-checkly-v3.2.0-windows-amd64.tar.gz

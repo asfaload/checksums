@@ -1,0 +1,6 @@
+db3185c26c50851a6abf7993115a0f062d6c11a5  ./pulumi-resource-hcloud-v1.45.0-darwin-amd64.tar.gz
+0091cecaf8d887eeefd4ba6ac1338e8e5048b444  ./pulumi-resource-hcloud-v1.45.0-darwin-arm64.tar.gz
+18b12b7f11e42e58dd7b1bedd097998824247733  ./pulumi-resource-hcloud-v1.45.0-linux-amd64.tar.gz
+28a7b6235cc9a0bdb5f3415ce5cfd2b771279ff2  ./pulumi-resource-hcloud-v1.45.0-linux-arm64.tar.gz
+f08b8e80063070e215d2392e98a288c547d3fd82  ./pulumi-resource-hcloud-v1.45.0-windows-amd64.tar.gz
+81121884eed27b4c18358e7392ecc10aee15e241  ./pulumi-resource-hcloud-v1.45.0-windows-arm64.tar.gz

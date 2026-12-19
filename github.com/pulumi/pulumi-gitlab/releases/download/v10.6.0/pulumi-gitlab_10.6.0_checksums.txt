@@ -1,0 +1,6 @@
+c417d043034a41b86f03d30e5463dee4fa6c8d70  ./pulumi-resource-gitlab-v10.6.0-darwin-amd64.tar.gz
+5d5660144ba96f3a256c7225899cd1181be2cce6  ./pulumi-resource-gitlab-v10.6.0-darwin-arm64.tar.gz
+1308bd72c524404d92db0cb6e129c0cf280219e5  ./pulumi-resource-gitlab-v10.6.0-linux-amd64.tar.gz
+e60b3d4e82f5963d6ed0d0d7afc7100ce0b1421d  ./pulumi-resource-gitlab-v10.6.0-linux-arm64.tar.gz
+765433ceaf8c5082c352cff21695db96e69d6061  ./pulumi-resource-gitlab-v10.6.0-windows-amd64.tar.gz
+4393aad3b1593f8b48eb78d51ffac249a69b9772  ./pulumi-resource-gitlab-v10.6.0-windows-arm64.tar.gz

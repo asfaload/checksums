@@ -1,0 +1,41 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA256
+
+bd7a2db661f3c5f03b9eb2828bdfd44cfbb885ca87cc642d1091eb33c2ee8b12  qpdf-12.4.4-aarch64.AppImage
+81df92b721cf79934134b931667dbd48a95a19884ca07ff162de83caa7cbf5de  qpdf-12.4.4-aarch64.AppImage.zsync
+4c727247c38776f1ba154322542e6c5f6b083a3dbfcbf61863d7fd3b570e328c  qpdf-12.4.4-bin-linux-aarch64.zip
+97a6a97d983827e9e89694b02936c41bd832af0646a7dd0058825cb4f6da4f04  qpdf-12.4.4-bin-linux-x86_64.zip
+135c637c7219a18d246360b31c4fde0d6bafb618efab39a19e9fa205bdfad1eb  qpdf-12.4.4-bin-macos-arm64.zip
+4f0619fcb8acf8554034b1d7bfc9fd569cdca89d93beb393f257d88fba0e8472  qpdf-12.4.4-bin-macos-x86_64.zip
+50fdb82ef401a9f20f5c75bbc73004f01344ee497fbce5d3e2f3d8d93dc5832f  qpdf-12.4.4-doc.zip
+b8b44c44c2262350e3aed6bc6047352be6bb9a193c18bb90d0ed8f735d57c0a6  qpdf-12.4.4-mingw32.exe
+1ff6e5008ebd987989e2485099eb96434b984895a872ba5249e6b871767550c1  qpdf-12.4.4-mingw32.zip
+dff2126a5faae0a1d2457ca7cee283e2098610782fe9c81742504d3ae100f890  qpdf-12.4.4-mingw64.exe
+d169daa7986b9da34e336e6f8be10b873f65ae39cf280658f16e168230c00f7f  qpdf-12.4.4-mingw64.zip
+84f838e756ab0f2c1b287811f8cf31f51dc8dd9c8650ad79be8c2fdfefdf27ef  qpdf-12.4.4-msvc32.exe
+393b0c14d115cf1bab1f870c38fd3fe932ddedae069ebc5f1de46be7b107a97e  qpdf-12.4.4-msvc32.zip
+2fa9858ddf0eef242e5bf49aab926a89f306faf375fe0ff7e69a97b39dbdf11a  qpdf-12.4.4-msvc64.exe
+1923ff288877af3ed67dcf3cfa2ef17eebb7e7b230f6775beeb2aa85dbd6cdad  qpdf-12.4.4-msvc64.zip
+cb562cf07c34248fba77a0ffcff536c345f30f859430d631073258ff90f88c2a  qpdf-12.4.4-msvc-arm64.exe
+8352ba7b6769ffdeadb8750b32d7e4a40003a92f4d88df995a4d8aaf92937ca0  qpdf-12.4.4-msvc-arm64.zip
+a01a144904e591f075ffb9e9e559efb52996279badd88ac46d662d3bbc5e36ef  qpdf-12.4.4.tar.gz
+7706862bf1a80db491c928e7a2179cd17796f13532980fd25c52a79b27f7cd49  qpdf-12.4.4.tar.gz.asc
+5f86501504079ce9dd3b63bbb8ad95a24a51e6b4bbb5760a98accd32811d3ab3  qpdf-12.4.4-x86_64.AppImage
+0246628daa49878e8cf965e8d5d9b6a67ac5b739ed2f1287198d2093ec8aab3a  qpdf-12.4.4-x86_64.AppImage.zsync
+0848ad6258023ffe011d5c38595338114fe186510266aa01479ddfb2be6cffed  vcpkg.zip
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCAAdFiEEwslrEAEf4Anm0d+CinXRCZgBLH4FAmsoZe8ACgkQinXRCZgB
+LH4CSw/9HNJwIDt8TxWTx9HF1k5Ojxj6eQZczAZLtbzrNOttXj14bXAl47zXlS45
+RNHwb/eiw9nBhTChHINQvp1Ju03/HiFnwWwGZUtlUQ53uxjA2cDQ1lAl7RKuW/j/
+pBMujFg8HixyjqofWFTX83I54lKURoe7/0iIrhRzFoxoSTViVw5B+Y2HCVDHtiza
+x+XOyT/yugU7VZ/xucBX+fModVagAZs69l9mY159f2xU7e5+MZ3Li1hQHBvCUVdf
+RoEqPVvBtFYXKDpeMxQ+xTo9De/bOfWKe7vaEy4mxaKvDpV8yP3wqz6oXBKtkEVj
+aE0yEBOchNzgzqzV24I7g2YS4eyTWMmq2AesiI27k2cIat/XQADxTIwUN8CSkLg7
+V0hnWxHB6HDhLAEcIsr9/UL6KubXgA9MMvbMIfncyMwKc8gohbdKvdQKiMV1U3w6
+ojBDa3NvaTzk/kB21VhJ0VckP+hjN6HjrRYbSv6UWp9A5S0+zgWXl9BH8y8BvYA2
+qhgSw06sS6R3hsOzJFJ+kTvqKLu1H00NUIoizlKopoP7iq0Zd8KUt9VZ3OyvlPCu
+yTtdfQW81LRDkYqXIO7MYrqR7hSPcxuO5pLTb+PjuLurFTOgc/IHmBDlioDvQz6X
++Ui//jIL910DSdBS/Oc9SjY0jQ2l4sveOiIqwfxLt4/bDwyVQKw=
+=zRph
+-----END PGP SIGNATURE-----

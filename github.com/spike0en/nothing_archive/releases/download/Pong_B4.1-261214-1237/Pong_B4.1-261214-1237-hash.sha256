@@ -1,0 +1,52 @@
+# ===================================================================
+#                      NOTHING ARCHIVE FIRMWARE
+# ===================================================================
+#  Model:        Pong
+#  Build:        Pong_B4.1-261214-1237
+#  Source:       https://github.com/spike0en/nothing_archive
+#  Webpage:      https://nothingarchive.tech
+# ===================================================================
+#  Notice:
+#  Firmware images are property of Nothing Technology Limited (OEM).
+#  OTA payload extraction, incremental update patching, partition
+#  image generation, and archiving provided by Nothing Archive.
+#  If redistributing or repacking these partition images, please
+#  retain this notice to credit the project.
+# ===================================================================
+
+b60d95ccfbdaba1f867439bc877961ca0c70a8fbeedcf0b95ec692c53fce2736 *./abl.img
+c13b7d66943b3dfb009d935e75bb8b6372fc51c744c6bb6e34ba3d192f646787 *./aop.img
+774cbcabd89da1a02ff7f3512e84b4e7d06cdf41bb1338ad67643dd52047297e *./aop_config.img
+4180a06deb3bf308d416ab724e271ce0f99887eec7852f575459ebba8fc8474f *./bluetooth.img
+5c5cccc2338d62d8e1521a3cd9e39f1932343beab8af16f1f6ec7222288a9201 *./boot.img
+1bbd4129e684c9d276779a49415a7b78fb5f83c5ab4291d018328917c1dbd476 *./cpucp.img
+eaad6650444f3e4f225339f1b27089ec4d00347a0790676eff6ba3f5676adbd9 *./devcfg.img
+0944970ac82e4c6af6534dfae9e5734a23dd794acb4426f7c6446aec9477a99d *./dsp.img
+623706c80248114b099d6df28c975ccceb4a9b83e54bf760725da138953de317 *./dtbo.img
+0e17f35aa6badd51244246f20cf7fff4b331aa910add113f996a4de51917faca *./featenabler.img
+9e0f17ab7fbdd31b5fc46119145a2ff90ac0c274e6d4606929571bd2035282c6 *./hyp.img
+285210767b959577e9d438dd6f0132870c5eaad25731ae8df28c1a58a0982571 *./imagefv.img
+758468edb4d08e0b49c25934ebe48928219c6fafbaceb0ab525896160f129966 *./keymaster.img
+ce71f11a1cddff8a60f05d6b574985b564005c0db0748a28b6b395c87773e7b4 *./modem.img
+41511832ad3eb2d04be1a646471ce36877abf6c0330e92734b73b114e25e16f8 *./multiimgoem.img
+3a1c8ca346610c4e0eb3814eb081d6667f34eb04e466b8e604d02294aa4bbf7d *./multiimgqti.img
+adaa988d8bb3e8b6566dd213543687e6ade14cdb879ad766b3312cd72df80c3a *./odm.img
+0c4c76cb060e995716446cd2e20e8f30b4749f02c3b6c9ec59ddc0172559adc2 *./product.img
+039b2f6fecaa6c6cad6e28c5dd61e1cc0c3dd730004719950f70fdc4b0b3ed13 *./qupfw.img
+879c097b7daf3936d6c2371e56ca0695e9e23c55a307db1d9b936d3d79f4975e *./qweslicstore.img
+d9b5a34f804c21c47b410f1356bdeec0c0ec0d0074c430fb46b339c27f007054 *./recovery.img
+97b1840667d3167c724a9dc410b1aa7996b9776fa210df6887fd066beb018410 *./shrm.img
+525ef40fb890492991c31a64d673b2b6c82fede73af273f1f6e426b3cfe8c27f *./system.img
+45c16b221f894513e38aefedf4dbe721af54addef21ae13138ed71147fa937f0 *./system_ext.img
+7ff49964732dd66992291a35c27d19dcc1f2de75817d4bac1e146f1484ebbd40 *./tz.img
+e3274da22706008bfc25035d52eed77257f56f50e1263ba480b954d58cd0c0c6 *./uefi.img
+a70cff80f52bbdb4fa2122a7d8b24845a2db7d8548ade195cc61f8283013ba2e *./uefisecapp.img
+0fd7a2438e7ed0cee7359d9ca26453cc4280cfe557afd158935ae5f50166ef93 *./vbmeta.img
+13b3ff8b55f04356cbfddecf218bb76ee4c1c79de8ff72b613ad8298c76e7da5 *./vbmeta_system.img
+9560894234149e5132dc530d89c9699a35aaa0d91217183073e394b50ea5a0d0 *./vbmeta_vendor.img
+a85f4f41f5527b2a842a55d6b098b013e6b4e44c550067f724ae8023d095780b *./vendor.img
+4c588984327b53c761f606a2c42b5c8e356bdfb653d237380cf7c7bc59dc57c2 *./vendor_boot.img
+71fddb338b2f0265fca54394b45655618f02f1ac06b4a4bd8ff53f78fe5a9a6e *./vendor_dlkm.img
+c60854381719f5e100972f00ed0827724657b15fbb3dd909216be3f5bf47532c *./xbl.img
+0bfa4de08dd6d0ad8b96fe6fe07e406de94ee98850b88f97fbfc431abd7b3f2b *./xbl_config.img
+42b2bc8a0cd2bed443666ffd1646f5dcafbf5677d51dff913c9c85962fed7503 *./xbl_ramdump.img

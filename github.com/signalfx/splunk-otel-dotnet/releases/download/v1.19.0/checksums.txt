@@ -1,0 +1,9 @@
+066379019cacc853284e441db4b22aed50f0c290a925eb0704af267052cb9911  ./splunk-opentelemetry-dotnet-linux-glibc-arm64.zip
+6fc4835b50e600a8bdab1ce18f085a4386407aedb734fd6751af6bdecd5d59f8  ./splunk-opentelemetry-dotnet-linux-glibc-x64.zip
+5672cb9f91c88f937b455ed44fa96673e9b1e03abcbd7cc06a3bf4cc907d6bda  ./splunk-opentelemetry-dotnet-linux-musl-arm64.zip
+b62edd7d8efa20000173865737ac9e603da27d371b6f0cfa9f58b691038fa245  ./splunk-opentelemetry-dotnet-linux-musl-x64.zip
+d9c1bf2a69356f90258dc147002121e8043620710c4ddc82917733a5fa594aac  ./splunk-opentelemetry-dotnet-macos.zip
+35bf1d81031aea179f9afd69a37fc3a9a752afe2884cc2f00173504d855bb9da  ./splunk-opentelemetry-dotnet-windows.zip
+568c57f80187f955891780f47be7b10aa527cfbc3012284d414b029e1a01d263  ./nuget-package/Splunk.OpenTelemetry.AutoInstrumentation.1.19.0.nupkg
+067017b5c41dca0c36317043299a3e8330bb822dd764c513e36231055eb0ca54  ./splunk-otel-dotnet-install.sh
+0f2e06628136062263b336bd9adb75d04f41c0865bb99f3ab43cfb5bd2cbd29b  ./Splunk.OTel.DotNet.psm1

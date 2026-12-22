@@ -1,0 +1,5 @@
+9dc8629933b441983d481dd696cf2239b63a4b8daffd15d09e9f043fddfa5e44  anchore-k8s-inventory-fips_1.8.8_linux_amd64.tar.gz
+ceb33b98c4678dbbe16f07eda783cd1dc00678cebd953e948fa6de37edf10da9  anchore-k8s-inventory_1.8.8_darwin_amd64.tar.gz
+69b07389579d47eaa0b99b89b54d55d9cc4b0a1b665b8ceb5a843a41b54ca4a9  anchore-k8s-inventory_1.8.8_darwin_arm64.tar.gz
+041398c1c13953bc37d3f51996ff0adc1142d34cac646a31370fd0202e18a8bf  anchore-k8s-inventory_1.8.8_linux_amd64.tar.gz
+b442423cd9729901b92cd4587727b46869dfe5cc28c3bcba381cf3064f54feb5  anchore-k8s-inventory_1.8.8_linux_arm64.tar.gz

@@ -1,0 +1,51 @@
+# ===================================================================
+#                      NOTHING ARCHIVE FIRMWARE
+# ===================================================================
+#  Model:        Galaxian
+#  Build:        Galaxian_C5.0-261215-1801
+#  Source:       https://github.com/spike0en/nothing_archive
+#  Webpage:      https://nothingarchive.tech
+# ===================================================================
+#  Notice:
+#  Firmware images are property of Nothing Technology Limited (OEM).
+#  OTA payload extraction, incremental update patching, partition
+#  image generation, and archiving provided by Nothing Archive.
+#  If redistributing or repacking these partition images, please
+#  retain this notice to credit the project.
+# ===================================================================
+
+1ade3987344048de47f62b91fd7bcf9ee018a46b0291b9f23265ddb9174afd11 *./apusys.img
+fc7ea5ba58862dfe0ab74eb288c76ea700cc53e2de2bda7f116f22a5041cdf7a *./boot.img
+bd9b87647fd5f961cd24d9f39f53dfdfc877fb6bf85e47a53c236c9f91894cc5 *./ccu.img
+de4dba494ec988b17d38ae11bd8e292621141d028f148c2df21442423690486f *./connsys_bt.img
+d958a6d5d8b164ace177ad78d3299ed6ff4581c2b6dea2fc06752166ab0f2082 *./connsys_gnss.img
+ca5d9578b30cacbf75c5d7ab5fef277dbf6a38365da0a6bd80f2c041a5eab936 *./connsys_wifi.img
+a14debc939a109babb90f5609791fa8cec2826d4d4ab0e1a15282ba5426c2014 *./dpm.img
+2c29808ae42a6a32811110b65fed8048dbbbc3157d6df6a0a4b9bb29e9122789 *./dtbo.img
+4fb7f2b276fcfabe017d19ec836598c8ca9ad729eaf1e42843479124d25fdae3 *./gpueb.img
+7eebe060feb218c49e9ccee0c3b8bff8df6913dec102572be326d8ae357e0139 *./gz.img
+6494213d24f72e71b2fd4f77a6ce3f667b4f6abd703fdfc207d31facf68b8e4b *./init_boot.img
+f36def73814e2dfde8a31c0a6d937e4685bcaf0291cfe60bf740f8b83c7a8a7a *./lk.img
+365b8f2c0d8e8034cafa89f3964af2e39fd668c496a0804f95c687da8c478e3c *./logo.img
+23bd1ef952d17271de8204a2a38c454163367d7b675237f5a3d28d1b686e8464 *./mcf_ota.img
+4c53f26b0bd54825185cb59eb607c4ea6f698076a2365e7c047e7d6cc3720b06 *./mcupm.img
+ac93d412cfaadd1983308b72f487ef533d89608ba3d1c5355db02efcfee8c06c *./modem.img
+c4dd8e28a989f4f08693c41421872aff539ea6cae199e7083500d7fc9d8a661d *./odm.img
+0c7904e74a96445c13ec41a72c7d74e2789b29179dedf01ef8e84b6bc0642849 *./odm_dlkm.img
+ec395bf0194100e624f1fdfa452c2cd304a12a60cbad4e1e8d046a0ff52ea4c5 *./pi_img.img
+91c46a8cb5417f2f1e093d7b1e10c0fba67e6a01dba9ae48f66322411940c989 *./preloader_raw.img
+ed23cf2b0d802c635afae4a633c5af14fa8ae7c5d6c5e35306efc1608ad2f62c *./product.img
+6d5869561a2ec662dcb422396fb28f4d270a953aa9421fbd76152b83cc6f2ee5 *./scp.img
+ea65503437ded90b6af648b6456f838154af349d443f5bf749216abd2b57d07d *./spmfw.img
+d6fe794ab6354ec53391635eb522af6988979815d584753b968e5cbc4d7e1760 *./sspm.img
+a1f7a4308b5a28c82fd06f48b0543dbaa641e46969943450e3c95b7628b8680d *./system.img
+814c14f2a1115d5dd4500f7e3a5057bdb0af99141cbaa4883648f3756a5caca0 *./system_dlkm.img
+3ec9f0f92fff35e7105bd9e19e75cfa744a90fc9146e91728124a2d9c57bd23b *./system_ext.img
+3cd0a852c18d78026e41efeac2767fbdcbba2b2b3412626e63ecfce698ded545 *./tee.img
+de71f1286ac9f749147c0517e5df1820495b0d14d6676873d271a8ded5e9295c *./vbmeta.img
+0a2a33f2e27f4577142f50e3a3bd5eeb91a3cfa4704a616f36abc9cbe6743daf *./vbmeta_system.img
+4d1b1a0a6a9edc58908da875d519b858048de0f71fb3791a1a5cafffb012e699 *./vbmeta_vendor.img
+0eba7e900b3afcfc727e8fd91a54e6612664a67423d2de7eb7bd099eff7b9885 *./vcp.img
+203cc0c001bf9b47f5dafc164e66ee797bc33b9b36656bfdd9d64e87b67928c3 *./vendor.img
+2c10b7730b895871c5936ee171d3a1d7252a64cc281a621633eb2f0367167d46 *./vendor_boot.img
+4f495436058987ee2344a48967c676bad930d4d7c366a711ac5c29b59b261052 *./vendor_dlkm.img

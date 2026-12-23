@@ -1,0 +1,6 @@
+322ad69725a74b0d84174b97fb810cfcaa6d40ae260ae68ecd008029cc153320  ./matrix-alertmanager-receiver_2026.12.23_darwin_amd64.tar.gz
+af2c460ca2fa6156a9953a69d5f00939ddf5126e0f891369a3e6cdfedae42fdd  ./matrix-alertmanager-receiver_2026.12.23_darwin_arm64.tar.gz
+b9dd76ea758580d51f7d5e519a83ab90c623b1671b42a1663caffc15337c4eb9  ./matrix-alertmanager-receiver_2026.12.23_linux_amd64.tar.gz
+a3108ed27a60ca582113e88ee4ddd58e9ed9e653440629453be0efd1cb2efe06  ./matrix-alertmanager-receiver_2026.12.23_linux_arm.tar.gz
+015fe899780e323403a0abbc82d4581812a7a1a5d74cdf4a662fe807bd0ccf50  ./matrix-alertmanager-receiver_2026.12.23_linux_arm64.tar.gz
+95e024920fd4193cdbf8fa66fc5a7cfb1c79bcf4ad1d5683a72f5a6db62cfa08  ./matrix-alertmanager-receiver_2026.12.23_windows_amd64.tar.gz

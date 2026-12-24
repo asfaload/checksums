@@ -1,0 +1,6 @@
+668fe37178f151ecd4a7b9b2419fc71bcbc635d4  ./pulumi-resource-mailgun-v3.9.4-darwin-amd64.tar.gz
+2d716f468319bbbe7b6ddc695ebc93eead32a0a8  ./pulumi-resource-mailgun-v3.9.4-darwin-arm64.tar.gz
+f04e51780ea34cbb6cba6050aebaa5ef6517b699  ./pulumi-resource-mailgun-v3.9.4-linux-amd64.tar.gz
+d7e77274081cb5d16560f11899754309b52fbe59  ./pulumi-resource-mailgun-v3.9.4-linux-arm64.tar.gz
+f1b380c6f36bf39a48eaa2ab74ccace833e92642  ./pulumi-resource-mailgun-v3.9.4-windows-amd64.tar.gz
+f0973562063fa57471e53cbb648ebb45c46f23df  ./pulumi-resource-mailgun-v3.9.4-windows-arm64.tar.gz

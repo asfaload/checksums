@@ -1,0 +1,6 @@
+9beabb5843d18388b53cbe3380670099e56cd5e3  ./pulumi-resource-tls-v5.6.4-darwin-amd64.tar.gz
+b8db11abf6b6423e40f917e1b84113a0def0dd8d  ./pulumi-resource-tls-v5.6.4-darwin-arm64.tar.gz
+8f0c7bf52b931382a5639f1547e0f04e78109117  ./pulumi-resource-tls-v5.6.4-linux-amd64.tar.gz
+4a5a448ffcbd08f6da8efdda93408158ec212d03  ./pulumi-resource-tls-v5.6.4-linux-arm64.tar.gz
+65344496520a53a8871d3208b33006d509c61715  ./pulumi-resource-tls-v5.6.4-windows-amd64.tar.gz
+38bd41c2ea435a60c75b76d8938395e7cc03f39d  ./pulumi-resource-tls-v5.6.4-windows-arm64.tar.gz

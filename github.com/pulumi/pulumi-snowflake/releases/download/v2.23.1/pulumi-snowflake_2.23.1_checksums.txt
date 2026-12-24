@@ -1,0 +1,6 @@
+815efde08b0805be798a322ac077d2b5b54d3c05  ./pulumi-resource-snowflake-v2.23.1-darwin-amd64.tar.gz
+e730cca91cd11ae9facf1da5f7cfd4c91dd250ad  ./pulumi-resource-snowflake-v2.23.1-darwin-arm64.tar.gz
+9ba7b4287b3ad42cb303b340343398c342bc35f1  ./pulumi-resource-snowflake-v2.23.1-linux-amd64.tar.gz
+68bc6b20821a290b6068e866b71c1de45097e34e  ./pulumi-resource-snowflake-v2.23.1-linux-arm64.tar.gz
+f72e66cf5409f9a553091394a7c01d28ff0b21fe  ./pulumi-resource-snowflake-v2.23.1-windows-amd64.tar.gz
+43caecf3164db4a6dda21767879ec2b82b19e4f3  ./pulumi-resource-snowflake-v2.23.1-windows-arm64.tar.gz

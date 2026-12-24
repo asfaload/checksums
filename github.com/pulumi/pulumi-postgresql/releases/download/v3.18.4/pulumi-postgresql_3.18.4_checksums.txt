@@ -1,0 +1,6 @@
+2f60aaec259d725d83141064bea269b5269e7ae8  ./pulumi-resource-postgresql-v3.18.4-darwin-amd64.tar.gz
+2c3177ecfa44ed2265e50613668e0fff7ae7d7ee  ./pulumi-resource-postgresql-v3.18.4-darwin-arm64.tar.gz
+ef8b42c26a0bf1feaf35d15120bf5704e8ffc610  ./pulumi-resource-postgresql-v3.18.4-linux-amd64.tar.gz
+668276b461c60b50a527fe9a7f729b60cc829492  ./pulumi-resource-postgresql-v3.18.4-linux-arm64.tar.gz
+f275addae003f0dac344bd497c77628943c989dc  ./pulumi-resource-postgresql-v3.18.4-windows-amd64.tar.gz
+dd4e091d1b47581d8c968589dea49e1f070eb067  ./pulumi-resource-postgresql-v3.18.4-windows-arm64.tar.gz

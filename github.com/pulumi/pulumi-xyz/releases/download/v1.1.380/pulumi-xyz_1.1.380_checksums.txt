@@ -1,0 +1,6 @@
+cd52966d4fb841abfdd7bca0f7a92bcdfdba82cc  ./pulumi-resource-xyz-v1.1.380-darwin-amd64.tar.gz
+d6fbbb0bfd4852e9922e8702ee935c45c3f97123  ./pulumi-resource-xyz-v1.1.380-darwin-arm64.tar.gz
+00ede6da0a1d767ea832291d68645e633f9fe1f5  ./pulumi-resource-xyz-v1.1.380-linux-amd64.tar.gz
+de721a42e4108cf801d3a131e206741ba2967221  ./pulumi-resource-xyz-v1.1.380-linux-arm64.tar.gz
+511faa1414e2f6a6553b494572cb01701858013f  ./pulumi-resource-xyz-v1.1.380-windows-amd64.tar.gz
+cb5a2ac46475943e6d74df03d179ab38b8fdbf42  ./pulumi-resource-xyz-v1.1.380-windows-arm64.tar.gz

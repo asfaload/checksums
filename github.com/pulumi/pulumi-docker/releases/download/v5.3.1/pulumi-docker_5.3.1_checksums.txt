@@ -1,0 +1,6 @@
+d9e15670a1846b22b01fd52f59bc70fd0e01fcad  ./pulumi-resource-docker-v5.3.1-darwin-amd64.tar.gz
+fc15fc8e72967a2470e9d12716a7f667992cc982  ./pulumi-resource-docker-v5.3.1-darwin-arm64.tar.gz
+bfc07a5ee1cc99d95ba03d9f59a9d2a6c020cabd  ./pulumi-resource-docker-v5.3.1-linux-amd64.tar.gz
+548ecc018988ab06cb5f66417608117fdd0f132a  ./pulumi-resource-docker-v5.3.1-linux-arm64.tar.gz
+042dd6f1f19344b274aed666aac5b52658f117b4  ./pulumi-resource-docker-v5.3.1-windows-amd64.tar.gz
+77595f580dc3a5fc02d8c47808ac33be30422bac  ./pulumi-resource-docker-v5.3.1-windows-arm64.tar.gz

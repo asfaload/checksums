@@ -1,0 +1,6 @@
+fb81aaba6d2f970b411476389de1ab4ad480ea2e  ./pulumi-resource-nomad-v2.6.3-darwin-amd64.tar.gz
+498f4b449361d6ca95e2f824a6294b9d5aed1690  ./pulumi-resource-nomad-v2.6.3-darwin-arm64.tar.gz
+e6adcec47f429acfbf9175ef34fb745f8cec087e  ./pulumi-resource-nomad-v2.6.3-linux-amd64.tar.gz
+4fbc44687e92fcd83efa8b54c1d133fb79bb0936  ./pulumi-resource-nomad-v2.6.3-linux-arm64.tar.gz
+43bcc2970cfef4de83836af6c74212921ec80a41  ./pulumi-resource-nomad-v2.6.3-windows-amd64.tar.gz
+b0786f731361881d333dc4e9171f9d5a5c3d14b7  ./pulumi-resource-nomad-v2.6.3-windows-arm64.tar.gz

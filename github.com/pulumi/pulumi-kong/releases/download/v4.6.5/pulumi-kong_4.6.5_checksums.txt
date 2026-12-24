@@ -1,0 +1,6 @@
+6b46f973584cf444ecfa51e54222d229615fd16c  ./pulumi-resource-kong-v4.6.5-darwin-amd64.tar.gz
+8eb238c2b52a379ddf605d7a25ffb86995c74a5c  ./pulumi-resource-kong-v4.6.5-darwin-arm64.tar.gz
+17e49ff68e75cb355d1da808478dbc23c504b378  ./pulumi-resource-kong-v4.6.5-linux-amd64.tar.gz
+9e52f943c0df32de261619440d6065a9a24bdf3a  ./pulumi-resource-kong-v4.6.5-linux-arm64.tar.gz
+0fb040f6b9efbdfc5e941e010138250270b6bc74  ./pulumi-resource-kong-v4.6.5-windows-amd64.tar.gz
+835aeabcf58bb540587402343ed62d59e66dc1ca  ./pulumi-resource-kong-v4.6.5-windows-arm64.tar.gz

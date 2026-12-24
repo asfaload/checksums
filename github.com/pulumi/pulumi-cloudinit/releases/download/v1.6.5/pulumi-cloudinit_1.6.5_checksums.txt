@@ -1,0 +1,6 @@
+12507d2a89f92a845fec6166472f645152d02f36  ./pulumi-resource-cloudinit-v1.6.5-darwin-amd64.tar.gz
+c8071886bd0bd0f7e8367e94c13a08e30bb23e26  ./pulumi-resource-cloudinit-v1.6.5-darwin-arm64.tar.gz
+d9858a0d9db05fde3652019df69cfdb5b8d171e7  ./pulumi-resource-cloudinit-v1.6.5-linux-amd64.tar.gz
+25013309148fe843413d02b069da81e0cc1d69b2  ./pulumi-resource-cloudinit-v1.6.5-linux-arm64.tar.gz
+bb8ef4c1f5a72e8f28db8e43f4676f6d0dd2db5e  ./pulumi-resource-cloudinit-v1.6.5-windows-amd64.tar.gz
+6fe8e4a6d2bac8aef88e79eeacc7a2a4de339e4f  ./pulumi-resource-cloudinit-v1.6.5-windows-arm64.tar.gz

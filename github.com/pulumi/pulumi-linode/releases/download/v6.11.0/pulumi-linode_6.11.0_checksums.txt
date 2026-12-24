@@ -1,0 +1,6 @@
+27d8d1b682cc24e447cead35939080be5377828b  ./pulumi-resource-linode-v6.11.0-darwin-amd64.tar.gz
+a48ddd6b459fa59ecdb2f41b8b3f7441a838312c  ./pulumi-resource-linode-v6.11.0-darwin-arm64.tar.gz
+69d42535a20a9e33e8a7542dd266752360310aa6  ./pulumi-resource-linode-v6.11.0-linux-amd64.tar.gz
+79101c18d70a36385ef78f8bd72e44fcd373bea9  ./pulumi-resource-linode-v6.11.0-linux-arm64.tar.gz
+749f33885b72924fd0d755afdf423dd860a23d16  ./pulumi-resource-linode-v6.11.0-windows-amd64.tar.gz
+364421e18dbff79b6d9e87e87a0aa63fa5a089fa  ./pulumi-resource-linode-v6.11.0-windows-arm64.tar.gz

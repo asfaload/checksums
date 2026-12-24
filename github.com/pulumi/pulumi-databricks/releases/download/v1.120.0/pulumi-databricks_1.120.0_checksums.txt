@@ -1,0 +1,6 @@
+5a7392c3a4e6927bf30da2202856c678635b7fc6  ./pulumi-resource-databricks-v1.120.0-darwin-amd64.tar.gz
+2a69d715ed76281c8e27b6c32a2690dd2f3fc870  ./pulumi-resource-databricks-v1.120.0-darwin-arm64.tar.gz
+d45816576cc9b1c47cd531869b54f3ffcfbdc978  ./pulumi-resource-databricks-v1.120.0-linux-amd64.tar.gz
+cf46baca67f907364215a48c0eda3cee2f045ed6  ./pulumi-resource-databricks-v1.120.0-linux-arm64.tar.gz
+342c4ee479cb39e28405f8a74098a2ed53d0ca8c  ./pulumi-resource-databricks-v1.120.0-windows-amd64.tar.gz
+ce3f4513498a5b4caf21bc667e6ded52ed8e293e  ./pulumi-resource-databricks-v1.120.0-windows-arm64.tar.gz

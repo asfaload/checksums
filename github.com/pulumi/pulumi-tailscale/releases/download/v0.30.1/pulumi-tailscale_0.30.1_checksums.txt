@@ -1,0 +1,6 @@
+cd0865b07474a952ff873c950a92efcf7645e5a3  ./pulumi-resource-tailscale-v0.30.1-darwin-amd64.tar.gz
+63011fc6554c79daaa790b7c75c3ac22978cb7bd  ./pulumi-resource-tailscale-v0.30.1-darwin-arm64.tar.gz
+694a96fd16d8a87073338da7d5525fdd687c4db2  ./pulumi-resource-tailscale-v0.30.1-linux-amd64.tar.gz
+05cac3d1358289195d90a2a9f92f994c242d25b3  ./pulumi-resource-tailscale-v0.30.1-linux-arm64.tar.gz
+f2c8fd6181575bb28022a5294faba737648950f7  ./pulumi-resource-tailscale-v0.30.1-windows-amd64.tar.gz
+515acb88dac02d67c0f9e0bb2ec89ce4e39e8d3b  ./pulumi-resource-tailscale-v0.30.1-windows-arm64.tar.gz

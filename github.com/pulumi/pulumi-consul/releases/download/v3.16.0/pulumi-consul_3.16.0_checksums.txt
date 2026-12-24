@@ -1,0 +1,6 @@
+08d7b0cef3660a1bb98aa0ec578e1a19610fb1b3  ./pulumi-resource-consul-v3.16.0-darwin-amd64.tar.gz
+c9aa24e36d3aa4107590df0bc3ed79959b73830e  ./pulumi-resource-consul-v3.16.0-darwin-arm64.tar.gz
+e16b45cc7448c5b8a4f32d7a3ad3e4a5d356f68d  ./pulumi-resource-consul-v3.16.0-linux-amd64.tar.gz
+1a01d78cf57feca3356ef47d271ddbd9c226b987  ./pulumi-resource-consul-v3.16.0-linux-arm64.tar.gz
+9e4a137b4111dbb80a79c3f54eb1abf393889e1a  ./pulumi-resource-consul-v3.16.0-windows-amd64.tar.gz
+922663dfe68e9084693220768aa2212a19f75122  ./pulumi-resource-consul-v3.16.0-windows-arm64.tar.gz

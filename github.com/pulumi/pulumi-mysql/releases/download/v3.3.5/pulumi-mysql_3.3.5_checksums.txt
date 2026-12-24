@@ -1,0 +1,6 @@
+8e8ef35964d5ca4b35a420800735ad42109644e0  ./pulumi-resource-mysql-v3.3.5-darwin-amd64.tar.gz
+5432c0ae3a8e3424312fefe2fd789be9328861e0  ./pulumi-resource-mysql-v3.3.5-darwin-arm64.tar.gz
+5d4525118ea3f71dc8e4947e395fbf8b1c788e18  ./pulumi-resource-mysql-v3.3.5-linux-amd64.tar.gz
+b8d6f38e19f94cbce032632ac1b7466c712d83c3  ./pulumi-resource-mysql-v3.3.5-linux-arm64.tar.gz
+94995825f1c21a48c11c50d8c29b97150a4dfe14  ./pulumi-resource-mysql-v3.3.5-windows-amd64.tar.gz
+2aaaf9b4259d49c810c1a2aabc53247c2d70672c  ./pulumi-resource-mysql-v3.3.5-windows-arm64.tar.gz

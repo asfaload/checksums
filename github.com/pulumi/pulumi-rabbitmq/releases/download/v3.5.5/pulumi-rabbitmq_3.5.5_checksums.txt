@@ -1,0 +1,6 @@
+bf6e8ec25fbc1e4e7b9cdae06b73a5bf36ae8334  ./pulumi-resource-rabbitmq-v3.5.5-darwin-amd64.tar.gz
+5408e0dea9bb793c6ab19b915b29f64dbb8d256d  ./pulumi-resource-rabbitmq-v3.5.5-darwin-arm64.tar.gz
+9b4505cce02d6a545c0207a80308964955bbe01a  ./pulumi-resource-rabbitmq-v3.5.5-linux-amd64.tar.gz
+1db6825786241fad177648b141150340dd470583  ./pulumi-resource-rabbitmq-v3.5.5-linux-arm64.tar.gz
+89b5f5f19c9195c5ae821b28e8d623564a7ad0bb  ./pulumi-resource-rabbitmq-v3.5.5-windows-amd64.tar.gz
+a6d7be420a534814354ac138d0269fe05107292a  ./pulumi-resource-rabbitmq-v3.5.5-windows-arm64.tar.gz

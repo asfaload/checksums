@@ -1,0 +1,6 @@
+08ddf9478655d0f971408fd8e8fdd8f7a35abfdf  ./pulumi-resource-keycloak-v6.16.0-darwin-amd64.tar.gz
+1dd1e6f571b94409dcc2d1c9bc0ec91a060394a6  ./pulumi-resource-keycloak-v6.16.0-darwin-arm64.tar.gz
+1cd075203490e127742b1fa976387709be358d3f  ./pulumi-resource-keycloak-v6.16.0-linux-amd64.tar.gz
+b36484ab3b1aeddfea120b324403fc955aa32673  ./pulumi-resource-keycloak-v6.16.0-linux-arm64.tar.gz
+c70a0f6de7f90dd4a61eb8ec786767e73507eef3  ./pulumi-resource-keycloak-v6.16.0-windows-amd64.tar.gz
+1a968b3232ed1636d1d66b7391d7d4c0923e022c  ./pulumi-resource-keycloak-v6.16.0-windows-arm64.tar.gz

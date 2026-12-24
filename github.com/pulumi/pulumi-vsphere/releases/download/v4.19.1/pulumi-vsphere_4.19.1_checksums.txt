@@ -1,0 +1,6 @@
+0edde2e3227059bbda51906c014a06f6e3b2bf70  ./pulumi-resource-vsphere-v4.19.1-darwin-amd64.tar.gz
+e7038b558a09d9a674c462dcc01401589b016941  ./pulumi-resource-vsphere-v4.19.1-darwin-arm64.tar.gz
+2f6b45113a02c92cd55b99b40af74ac6a75c2463  ./pulumi-resource-vsphere-v4.19.1-linux-amd64.tar.gz
+696620cdd4bac8e3362e4740802cf7427984cae8  ./pulumi-resource-vsphere-v4.19.1-linux-arm64.tar.gz
+d04ca5c4327d133fca92b23f24ad035ce1789838  ./pulumi-resource-vsphere-v4.19.1-windows-amd64.tar.gz
+99433af99fa5d52555714656d7e88e7cb0efdf09  ./pulumi-resource-vsphere-v4.19.1-windows-arm64.tar.gz

@@ -1,0 +1,6 @@
+1fe55b3e47464bad6325f71e0261732e22a57e2a  ./pulumi-resource-artifactory-v8.11.10-darwin-amd64.tar.gz
+f670d1d04c1b059b17a8a685e9735275c9016500  ./pulumi-resource-artifactory-v8.11.10-darwin-arm64.tar.gz
+e76c1065ba204b4217d38b2f6fcd55fb232c972e  ./pulumi-resource-artifactory-v8.11.10-linux-amd64.tar.gz
+c63c2760ac7d7bee9e578bf2cef0da6186cf1987  ./pulumi-resource-artifactory-v8.11.10-linux-arm64.tar.gz
+016906c1b57e6fc1ae63b918c893088ca1067ba5  ./pulumi-resource-artifactory-v8.11.10-windows-amd64.tar.gz
+807108eedfd07e114e6f334c425ebf2729de54f2  ./pulumi-resource-artifactory-v8.11.10-windows-arm64.tar.gz

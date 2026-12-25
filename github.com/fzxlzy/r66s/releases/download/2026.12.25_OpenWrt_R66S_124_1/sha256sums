@@ -1,0 +1,9 @@
+37270fedb47cfdf3f8894eb07f5d5a82db44fb0e5b03abb4c690d5393424fa6e  ./config.buildinfo
+df766feb13d6aac634afb98272710b5e2af72f9a1ede9a320f2d198920e4bf34  ./feeds-version.txt
+319555e1c58edf79033e6ba05b48a12eeaadb6b9fa9c32461bce32d21ae74ecd  ./feeds.buildinfo
+37270fedb47cfdf3f8894eb07f5d5a82db44fb0e5b03abb4c690d5393424fa6e  ./final-config.txt
+97bacf50df5ec4596369a7f4a507354f098a40d2b0bd559a3811e341f85943e7  ./full-config.txt
+e0a265c9a3ab7c52847ee3d8cca97e19506bfd68dd299db48b5b8d95e256932a  ./openwrt-rockchip-armv8-lunzn_fastrhino-r66s-ext4-sysupgrade.img.gz
+c1ed3e72dd5261234b174bd6807c4625a42395342ae1edfb8025fc930ff98c62  ./openwrt-rockchip-armv8-lunzn_fastrhino-r66s.manifest
+03e1c42ff74c5169d70a87b9d4525054f8968479e9e39fd1d8366cf7dcfe7f8c  ./profiles.json
+85b142d83dd751f3ecdf81818e483afa34fc962e860fe6e053befde897249400  ./version.buildinfo

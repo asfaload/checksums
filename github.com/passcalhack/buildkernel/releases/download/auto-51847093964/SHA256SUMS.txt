@@ -1,0 +1,4 @@
+bfcdbc4e409bd050cd276da371fcea743aaf44bc58e5e8dd2fecdff592daeab9  linux-headers-7.4.0-mainline_20261226-1_amd64.deb
+b23f7d2c10e47280027f536b7e2c32723e3bc0e44923df51652d328d494206ba  linux-image-7.4.0-mainline_20261226-1_amd64.deb
+ea37631c53d359b8280ea0483fdba412f0a966ff1ece655ba2905274520b5cbf  linux-libc-dev_20261226-1_amd64.deb
+6adba2f93bf48b8cb114ad2ee08a6d78f9d7db6c3afa5a2f21e45f332aa175cc  ../linux-7.4-mainline.tar.gz

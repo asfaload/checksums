@@ -1,0 +1,4 @@
+86b319ae83621ec2461de51f2f6f3b7505c9bfcbbb13d99a3f9ab3cade16747b  image-factory-linux-amd64
+ed28e2e414eb2ae80368fcbc2a8832489b8ec63f093c342df0c1f83fe93407bd  image-factory-linux-arm64
+c977fc02f754fe6b289d93bb5e7e990103e5728f50936580e174642b5de8cda9  sbom.spdx.json
+1cc68ccb9306921c2cff6c29abde949cd66cbfa6b34d81ec5198c932d605681f  sbom.cyclonedx.json

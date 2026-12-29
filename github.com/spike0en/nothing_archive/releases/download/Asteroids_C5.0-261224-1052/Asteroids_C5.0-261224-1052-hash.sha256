@@ -1,0 +1,54 @@
+# ===================================================================
+#                      NOTHING ARCHIVE FIRMWARE
+# ===================================================================
+#  Model:        AsteroidsPro
+#  Build:        Asteroids_C5.0-261224-1052
+#  Source:       https://github.com/spike0en/nothing_archive
+#  Webpage:      https://nothingarchive.tech
+# ===================================================================
+#  Notice:
+#  Firmware images are property of Nothing Technology Limited (OEM).
+#  OTA payload extraction, incremental update patching, partition
+#  image generation, and archiving provided by Nothing Archive.
+#  If redistributing or repacking these partition images, please
+#  retain this notice to credit the project.
+# ===================================================================
+
+d1ec864ae45f716d3ad2e4862560c5dd379b26b117bc53b2efe8b0360881650b *./abl.img
+a6e6b2e051a6450d1f8ab135d2411dbed89f167dd8eea0ed1a2dd9b47ed77b91 *./aop.img
+15c18acd4d8b150b525b5f04209a442743385504804f3f1d9b1487ba9cd26fbb *./aop_config.img
+e7285d64aa96ca52966e06f89dc2bc35b82074f4eabcd85cfa055bc6518a2d8f *./bluetooth.img
+a681627e98bc73a9d93e5b60dd9267aa0ad5ca64e5745ebb9da56b613420148c *./boot.img
+8451067e381ff8f0680d76f21deff87d7c568fded41ece74e9e98aa9b7a1d5c6 *./cpucp.img
+7a16548ef017bc6a3c4d7b343a2112d25bf3c5d254a5fdb73191b6a43f969331 *./cpucp_dtb.img
+7b5d3d9eaa863e831601c91142fc7ec6d10137936f6924e9daf94ed550426a4e *./devcfg.img
+14c2d2fe12c246dfa2391afbd639d6181fe65656a22b6bdd348ec5794774cf2f *./dsp.img
+1e57b2639bb9e8d5629aeb9fb6ddf60b02118754eb63603420f9562adc996b27 *./dtbo.img
+baa35d0e9f6d841161b38294746c22c7f56e43ed61ceb90593f7fb849dcc5e6b *./featenabler.img
+100a07a8372320855f0d01634ae561a429212cb6e4d559cf6a73ec1bd2666c63 *./hyp.img
+e0787f94ef1a3e0e7dc7639885469a8b5e0a9ca42520dd25d79fa70040f3d897 *./imagefv.img
+ca7f577086feb2f61b6339babe4de1493b2fcba478ac39d7801338285ef6667e *./init_boot.img
+c59065a7e3ea338be4c4c8311f0f95694199c361e1d38d4f9e7c5814e5e8f560 *./keymaster.img
+7524470dda45b5d3a3b0e8b6c834e77912c6f884f7533cd46e8620223ccf0f0c *./modem.img
+272448b932383f8c33ab552f95111b1038907fd7813933a03dd549b54e0b9c1c *./multiimgoem.img
+af901878f4911a291e747f0ed01032d36622de6abf40f7e3c9186b00f3679b6b *./odm.img
+4fa11e337259f2049b1966dd23db020d4de6825b2d4fc19b1d92111cc3f0dda1 *./product.img
+4f69733d8a86fc0a6beab6c25e02335e7ee32d2a4eb3e87bf097e3ff36ac057c *./pvmfw.img
+3fdb5768d1e225f430c38d80a2777ebbec067efad71cd707d5cb2b87b3bdfbfd *./qupfw.img
+1f4f9b895ab0bfc057158a76d39f28a252e7cd4d55adfe091c69a1ec8f4b55dc *./recovery.img
+6618360fbcb07a7b905f2bbb8a77ec1835046feb582ed4c828d8245966dc8ba0 *./shrm.img
+ce5a36334f12cd9622171d469fa0e61fa263432137fb70559f9c18bcb36a3c38 *./system.img
+805d78f608710a6f3cbe7b4a5b9ac2e562156520f8791f61def53145c565bc01 *./system_dlkm.img
+ebb1069d5e82a5941bf092eea3f337b3fcf768ca3dadc5eae8162d06142a95ae *./system_ext.img
+86b29b072b07b87e0ecd201f00b8bfda7705698131877c590e427cf49fbe1a1c *./tz.img
+0a6045ce0c7b80a15996913b5d60873e207d86015d56b4cd725cc518cf703e19 *./uefi.img
+7cdf47af3c0a6fbec81c18498541f2a09e2095060862b2864a9deef8c215b78e *./uefisecapp.img
+9d4d94ccdbf24807da0a378038be84665df41b445e41de1fad87e50dd7610ddb *./vbmeta.img
+2454edecbc25b7f7561d755848330e74230f3370a9aefa5d31ee884c74d8a1fe *./vbmeta_system.img
+ec0046dc9059155843bf38cd19cdb66345cfc3c27a181b19d8ef26fed8da5778 *./vbmeta_vendor.img
+346d042f806fdd5c78d6347952943b6ddbd713d0c5ca813813e8b9277c889166 *./vendor.img
+40f614f295add128364b7b76476f622348bb08b6845248f6b189deb74a45c8ee *./vendor_boot.img
+e87b02ecc26940f65f1ef89d8c01606ad25b62140ea73384e9a61764f1b0c176 *./vendor_dlkm.img
+442eebe42a305671c079f2e5b74e8448561252d259550934f4e1b5cfbad53466 *./xbl.img
+9623dc0fda56bbd38ff131eb9a8f9fdc94fc7403802516fca1e25a855d40d396 *./xbl_config.img
+974354411427f048c26d0f8dc00472ae2e4d2191928340d8827c7a889ebb5e3c *./xbl_ramdump.img

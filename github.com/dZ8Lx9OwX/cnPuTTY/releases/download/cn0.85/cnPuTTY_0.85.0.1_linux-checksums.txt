@@ -1,0 +1,27 @@
+
+Algorithm       Hash                                                                   Path
+---------       ----                                                                   ----
+SHA256          811FC50E0A564D277E30E7793B16C0B06EB30D00413B4E1C4AD449D7419C2BA7       cnPuTTY_0.85.0.1_linux_32-bit_x86.tar.gz
+SHA256          254B23060B5AE47AD2CB5C9FB161B2BDB75FA8B5FFE0E385F5B6C164B6A52D06       cnPuTTY_0.85.0.1_linux_32-bit_x86.tar.gz.sig
+SHA256          B314BB8BACD7744FC21D7BACAC20B9BA37D6B45764B426D8B0DE756295316578       cnPuTTY_0.85.0.1_linux_64-bit_x86.tar.gz
+SHA256          3AAA9CC30A7A05D0BD904B8CCEBA811981BAC9A96AC7172F205A17D2D0C2E0E4       cnPuTTY_0.85.0.1_linux_64-bit_x86.tar.gz.sig
+
+
+
+Algorithm       Hash                                                                   Path
+---------       ----                                                                   ----
+SHA1            E220292A0A2D1E931AB3360CEB85CA24DA9DA019                               cnPuTTY_0.85.0.1_linux_32-bit_x86.tar.gz
+SHA1            675A1C4BC5A371784B2BC4BB1C14FA30C36B874B                               cnPuTTY_0.85.0.1_linux_32-bit_x86.tar.gz.sig
+SHA1            5BC20CBA0348A5619FF7F611A9AABF465725D0D1                               cnPuTTY_0.85.0.1_linux_64-bit_x86.tar.gz
+SHA1            F39793AB18373CA5429E3FC1004532CD6A6C6414                               cnPuTTY_0.85.0.1_linux_64-bit_x86.tar.gz.sig
+
+
+
+Algorithm       Hash                                                                   Path
+---------       ----                                                                   ----
+MD5             946930BC086EF26EDBF74E05787BCB80                                       cnPuTTY_0.85.0.1_linux_32-bit_x86.tar.gz
+MD5             1A3DE7E1965B625E39CD20C6AE807D11                                       cnPuTTY_0.85.0.1_linux_32-bit_x86.tar.gz.sig
+MD5             F9D4BF4BA2BDCFB26737AE52479AE28B                                       cnPuTTY_0.85.0.1_linux_64-bit_x86.tar.gz
+MD5             7CF26457CB59B7CCE07C88F888B2BDD4                                       cnPuTTY_0.85.0.1_linux_64-bit_x86.tar.gz.sig
+
+

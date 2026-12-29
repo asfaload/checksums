@@ -1,0 +1,63 @@
+
+Algorithm       Hash                                                                   Path
+---------       ----                                                                   ----
+SHA256          378BA6576128FF20C716E3E1F144E9A4BAB1ECF74AC7A3EA9BA6B9461828BB52       32\cnPageant.exe
+SHA256          E4F08B505C8E21823C64E04D316C9779DB6AD16719F353750A2E6193B9FAEAB4       32\cnPuTTY.exe
+SHA256          63F18C119FEBE623E650C3004EAB4A222481107EC119FF4C6E3F35DB61EBB70F       32\cnPuTTYgen.exe
+SHA256          68D457C2224FB1FE04F169000412D774F104A36C90F57FAD39E0490C7BB14ECF       32\cnPuTTYtel.exe
+SHA256          91E9A6D9E932A016FC7A5241B66FD65A1389354D0197894660263C7F1A01A185       32\plink.exe
+SHA256          FB9D18EA83EDAE645516ED422843C720D662040983587DCC81676BD85929A676       32\pscp.exe
+SHA256          AEC6A2A4559C19EAF55990B43CCE8DB152B765178CD1851B1054F9C2651DAEC8       32\psftp.exe
+SHA256          0B8C258E7387DA454005B9E0C0A570A8CD2B2128BEDB2547E1E4C66730994DF3       64\cnPageant.exe
+SHA256          99B4859382E747419E2C3BF046CFD75E33BC563FC2E550EEA107CB7789EB845B       64\cnPuTTY.exe
+SHA256          2CA7A6D131DBEE1AEFD046F2AFE0790FC201B5ECB4BAA6061183C470C8557054       64\cnPuTTYgen.exe
+SHA256          E695DF96C63801E0A92105C97C5A79530D5495B8FA2CD6B2E7CF2E6363529C50       64\cnPuTTYtel.exe
+SHA256          BC0182891F074F1A418B9A867D81C4B7A80197435F846B8E969084A2C086A669       64\plink.exe
+SHA256          DC2F8F854440D763F9CE03E5BC99DD9D89419F9A970FB68E784A8EFB6EC2E9EA       64\pscp.exe
+SHA256          D3736F17DFD68012BD477D2E10D3D5652550B9A6B74F6657EE8A5632350C474C       64\psftp.exe
+SHA256          4796717A347DF073A46158D1633B156726733C6E35EA767039205655B8C4FD73       cnPuTTY_0.85.0.1_win_32-bit_x86.zip
+SHA256          C846FF21CC6F243F19AECE9D3F50D9EAB05B05CF64BC35B4B642167BCAA44D1D       cnPuTTY_0.85.0.1_win_64-bit_x86.zip
+
+
+
+Algorithm       Hash                                                                   Path
+---------       ----                                                                   ----
+SHA1            6748F5DBF9303419EDEC1C5064DC4CAEBA182AE2                               32\cnPageant.exe
+SHA1            E3FDEE62865DC4C67EA25AE3C6EFF7F200ACC137                               32\cnPuTTY.exe
+SHA1            F6875829224C84154833E8BF63AC342D52AB52A5                               32\cnPuTTYgen.exe
+SHA1            F5A3EC70DC07BF23F0106F0C23A528A9A9C53B97                               32\cnPuTTYtel.exe
+SHA1            E2BD588622A667E0EA275170715746C16A7082B6                               32\plink.exe
+SHA1            838F79983B593E886CD2F5183EB5426684F27620                               32\pscp.exe
+SHA1            B9F0C1990686C701906369506B5C71A143AC2E4B                               32\psftp.exe
+SHA1            436175C1FE775F5A968E4C0879F25F3BA1D33F7B                               64\cnPageant.exe
+SHA1            27354DFB05787ED7BC2A01AECC5BFF4453B03026                               64\cnPuTTY.exe
+SHA1            4C375220A3F75C96AFEE3314F7701A61494E3984                               64\cnPuTTYgen.exe
+SHA1            9C4CE730191C81D006A0AFBEA4B7A4C302C5BF10                               64\cnPuTTYtel.exe
+SHA1            D607EAC87B752F96581E7247081ECFF8A0424A13                               64\plink.exe
+SHA1            33D8A95E03CEEB5B0167A98BB7C87C356EBE4318                               64\pscp.exe
+SHA1            710B0579AADE9C4E042FF2C8CE188CEEF975CA12                               64\psftp.exe
+SHA1            FC5A102C266C05F230C88834FDA797C5A0EBECF1                               cnPuTTY_0.85.0.1_win_32-bit_x86.zip
+SHA1            7094FE56B870FB7E4005B87CA6FBE3BA881BD9BC                               cnPuTTY_0.85.0.1_win_64-bit_x86.zip
+
+
+
+Algorithm       Hash                                                                   Path
+---------       ----                                                                   ----
+MD5             F40EEEB09C2EAC949F9E75AE4B42E4F3                                       32\cnPageant.exe
+MD5             A2A5F3FE2100908659333ED5C19BD814                                       32\cnPuTTY.exe
+MD5             FDCA1A40DBE2D5A5AC7B598DC1AAA609                                       32\cnPuTTYgen.exe
+MD5             C8803F10EE6FEEA151EA304D517BC365                                       32\cnPuTTYtel.exe
+MD5             4BF6B3E6928575A03538CB7EB1EA1A50                                       32\plink.exe
+MD5             B80EE61B392DC07C37CB552B4FF4DF41                                       32\pscp.exe
+MD5             1435CC9FD8C074A3B42446DE841B4A67                                       32\psftp.exe
+MD5             DAB5920836B406E56FB12FCE30BF17C5                                       64\cnPageant.exe
+MD5             24AE6A82AB93EE5FDC20FCCA1CAA15DD                                       64\cnPuTTY.exe
+MD5             39B8769C818A7BC763ABD65A2478F6E4                                       64\cnPuTTYgen.exe
+MD5             AAF497B5AD5EF1ED4A97682CA8F4CC45                                       64\cnPuTTYtel.exe
+MD5             113B660CCC23CA337B19E85A055ED766                                       64\plink.exe
+MD5             1903A9CAE9EBB4053D0ECBEAF2485223                                       64\pscp.exe
+MD5             A36E49E9BCE01804FBC524EE75C7F99D                                       64\psftp.exe
+MD5             3BF8CB0560D44A077D1302B6ABBCF640                                       cnPuTTY_0.85.0.1_win_32-bit_x86.zip
+MD5             88C630D304322AA4072DA401151B2686                                       cnPuTTY_0.85.0.1_win_64-bit_x86.zip
+
+

@@ -1,0 +1,21 @@
+
+Algorithm       Hash                                                                   Path
+---------       ----                                                                   ----
+SHA256          4CEAD4D54433B27D1D027F6A9C15E12207E7E141220434F365F5D82530C31AEA       cnPuTTY_0.85.0.1_macos_x86_64.zip
+SHA256          B261B997D2C680793CF398C74EB82268996C2E7D621747B5F60E131D061BE61E       cnPuTTY_0.85.0.1_macos_x86_64.zip.sig
+
+
+
+Algorithm       Hash                                                                   Path
+---------       ----                                                                   ----
+SHA1            984E11A6924C7E197C374317EEF902722BFA8078                               cnPuTTY_0.85.0.1_macos_x86_64.zip
+SHA1            21D7D2F4E004B9DE7C8DFFEBF71FE0C6F4521E42                               cnPuTTY_0.85.0.1_macos_x86_64.zip.sig
+
+
+
+Algorithm       Hash                                                                   Path
+---------       ----                                                                   ----
+MD5             7B1D7672F2533DCBDDF2A743F6F198AC                                       cnPuTTY_0.85.0.1_macos_x86_64.zip
+MD5             28132A702B27486A8D89918D5018A05D                                       cnPuTTY_0.85.0.1_macos_x86_64.zip.sig
+
+

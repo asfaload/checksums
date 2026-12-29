@@ -1,0 +1,7 @@
+7e58b1dece59d66a7070a4d1e42ca8e30a4b82d5a084b4c3d2063a75b7fb534a *config.buildinfo
+d2ee78ca28093f7f6c74909ebe02fa250965c90cf480264f9c87e139e15f60ac *feeds.buildinfo
+1ba0d7ef365c731cb5f1110bae49eac1ff690b1ad9f30214b840814f1ff014bd *openwrt-[zyxel-nbg7815-openwrt-25.12.7-nss]-20261229-qualcommax-ipq807x-zyxel_nbg7815-initramfs-uImage.itb
+e45adb5127619982531419fdb5b4df0a01a37f3daad632eff8c80ac32c81343f *openwrt-[zyxel-nbg7815-openwrt-25.12.7-nss]-20261229-qualcommax-ipq807x-zyxel_nbg7815-squashfs-sysupgrade.bin
+bde2c126153c276443272824ef3c899fc2d614d6e6c78f5f54ebb3bb702971ac *openwrt-[zyxel-nbg7815-openwrt-25.12.7-nss]-20261229-qualcommax-ipq807x-zyxel_nbg7815.manifest
+dd068d0685d128d3f8c03465a03271162445d7098bfa5a4b73bbd7e92d5b92c7 *profiles.json
+35ebb20f574ba4cb15bba11bf1e40de26ba215f094e49335ed0f3a63992f11d9 *version.buildinfo

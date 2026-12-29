@@ -1,0 +1,5 @@
+40dbf6779547e32fc89c79f82b731addc0491ee5f8f4065b4f49bfa24f3a258e  sbom-operator-0.53.1.tar.gz
+e4879686dd7cfaaa1295fe1c0317e3955d8c0334ce8d1b5f0456364958efac17  sbom-operator_0.53.1_linux_amd64.tar.gz
+e4c54e22979bce1549d7ada34161000356c1b75922a3e8348a8090d465303525  sbom-operator_0.53.1_linux_amd64.tar.gz.sbom.json
+66e5f47b4a273cf5af5a8c80bef2b25c8af415d4e95af629c703e71f47b517b9  sbom-operator_0.53.1_linux_arm64.tar.gz
+8bc4879e0d0e11f1c023313ebda664514a13645bd2b7beb900017ca445e61543  sbom-operator_0.53.1_linux_arm64.tar.gz.sbom.json
